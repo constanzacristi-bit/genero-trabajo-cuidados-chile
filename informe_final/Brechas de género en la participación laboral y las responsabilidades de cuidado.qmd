@@ -1,0 +1,38 @@
+---
+title: "Brechas de género en la participación laboral y las responsabilidades de cuidado."
+subtitle: "Diferencias entre zonas urbanas y rurales de Chile."
+format: html
+editor: visual
+---
+
+## **Contexto y Agradecimientos**
+
+Este proyecto se enmarca en el trabajo final del curso de Visualización de Datos Ambientales de la Facultad de Agronomía y Sistemas Naturales de la Pontificia Universidad Católica. Para su desarrollo, se agradece especialmente la inspiración de los repositorios y el sitio web de Bastián Olea (<https://github.com/bastianolea>), cuyos trabajos sobre análisis y visualización de datos en R para Chile, brechas de género y otras temáticas sociales han servido como un valioso referente metodológico y visual.
+
+## **Brechas de género en la participación laboral y las responsabilidades de cuidado: diferencias entre zonas urbanas y rurales de Chile.**
+
+Las brechas de género en la participación laboral constituyen un desafío crucial para la equidad económica en Chile. Si bien la evidencia nacional muestra que la distribución desigual del trabajo no remunerado y de cuidados restringe la inserción laboral de las mujeres, los promedios nacionales pueden ocultar diferencias importantes entre zonas urbanas y rurales del país. ¿Qué ocurre cuándo comparamos estas diferencias territoriales? ¿Se mantienen las mismas brechas?
+
+Este proyecto es una exploración inicial de los datos de la Encuesta de Caracterización Socioeconómica Nacional (CASEN) 2024, con el propósito de profundizar en cómo estas brechas se manifiestan en distintos contextos territoriales y examinar la importancia de las responsabilidades de cuidado y los quehaceres domésticos entre las razones declaradas para no buscar empleo.
+
+## **Pregunta principal**
+
+¿Cómo varía la brecha de género en la participación laboral entre zonas urbanas y rurales de Chile, y qué importancia tienen las responsabilidades de cuidado entre las razones declaradas para no buscar empleo?
+
+## **Preguntas exploratorias**
+
+1.  ¿Qué revelan los promedios nacionales sobre las brechas de género en la participación laboral?
+
+2.  ¿Cómo varían estas brechas entre zonas urbanas y rurales?
+
+3.  ¿Existen diferencias de género y territoriales en las razones declaradas para no buscar empleo?
+
+4.  ¿Qué importancia tienen las responsabilidades de cuidado y los quehaceres domésticos entre estas razones?
+
+## **Resultados y visualizaciones**
+
+![](images/grafico_02_participacion_urbano_rural.png)
+
+## **Fuente**
+
+Encuesta CASEN 2024. Elaboración propia.
