@@ -1,3 +1,6 @@
+# Contexto y Agradecimientos
+Este proyecto se enmarca en el trabajo final del curso de Visualización de Datos Ambientales de la Facultad de Agronomía y Sistemas Naturales de la Pontificia Universidad Católica. Para su desarrollo, se agradece especialmente la inspiración de los repositorios y el sitio web de Bastián Olea (https://github.com/bastianolea), cuyos trabajos sobre análisis y visualización de datos en R para Chile, brechas de género y otras temáticas sociales han servido como un valioso referente metodológico y visual.
+
 # Brechas de género en la participación laboral y las responsabilidades de cuidado: diferencias entre zonas urbanas y rurales de Chile.
 Las brechas de género en la participación laboral constituyen un desafío crucial para la equidad económica en Chile. Si bien la evidencia nacional muestra que la distribución desigual del trabajo no remunerado y de cuidados restringe la inserción laboral de las mujeres, los promedios nacionales pueden ocultar diferencias importantes entre zonas urbanas y rurales del país.  ¿Qué ocurre cuándo comparamos estas diferencias territoriales?  ¿Se mantienen las mismas brechas? 
 
