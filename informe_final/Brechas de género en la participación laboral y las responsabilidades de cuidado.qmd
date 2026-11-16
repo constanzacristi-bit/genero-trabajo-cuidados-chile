@@ -31,7 +31,7 @@ Este proyecto es una exploración inicial de los datos de la Encuesta de Caracte
 
 ## **Resultados y visualizaciones**
 
-![](images/grafico_02_participacion_urbano_rural.png){width=75%}
+![](images/grafico_02_participacion_urbano_rural.png){width="65%"}
 
 ## **Fuente**
 
