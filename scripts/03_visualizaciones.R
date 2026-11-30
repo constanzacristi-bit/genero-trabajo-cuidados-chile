@@ -25,6 +25,7 @@ tipos_cuidado <- read.csv(
 # 3. Gráfico 1: Brecha nacional de participación laboral
 # Puntos con intervalos de confianza del 95%
 
+# Preparar datos
 datos_g1 <- participacion_nacional %>%
   mutate(
     sexo_grupo = factor(
@@ -62,6 +63,7 @@ grafico_1 <- ggplot(
     linewidth = 0.9
   ) +
 
+  # Puntos
   geom_point(
     size = 2.5,
     shape = 16
@@ -69,12 +71,11 @@ grafico_1 <- ggplot(
 
   # Etiquetas de porcentajes
   geom_text(
-    aes(
-      label = sprintf("%.1f%%", tasa)
-    ),
+    aes(label = sprintf("%.1f%%", tasa)),
     hjust = -0.4,
     color = "#333333",
-    size = 4.5
+    size = 4.5,
+    show.legend = FALSE
   ) +
 
   # Colores del proyecto
@@ -106,7 +107,7 @@ grafico_1 <- ggplot(
     caption = paste(
       "Chile, población de 15 años o más.",
       "Fuente: CASEN 2024. Elaboración propia.",
-      "Barras horizontales: IC del 95%."
+      "Líneas horizontales: IC del 95%."
     )
   ) +
 
@@ -141,21 +142,23 @@ grafico_1 <- ggplot(
 
     plot.title = element_text(
       face = "bold",
-      size = 15,
-      margin = margin(b = 8)
+      size = 16,
+      color = "#000000",
+      margin = margin(b = 6)
     ),
 
     plot.subtitle = element_text(
+      face = "plain",
       size = 12,
-      color = "#555555",
-      margin = margin(b = 16)
+      color = "#333333",
+      margin = margin(b = 12)
     ),
 
     plot.caption = element_text(
       size = 9,
       color = "#555555",
       hjust = 0,
-      margin = margin(t = 16)
+      margin = margin(t = 12)
     ),
 
     plot.margin = margin(15, 20, 15, 15)
@@ -169,13 +172,15 @@ ggsave(
   filename = "resultados/01_graficos/grafico_01_participacion_nacional.png",
   plot = grafico_1,
   width = 9,
-  height = 3.2,
+  height = 3.5,
   dpi = 300,
   bg = "white"
 )
 
 # 4. Gráfico 2: Participación laboral por sexo y zona
-# Preparar los datos para conectar los puntos
+# Dumbbell plot de brechas de género
+
+# Preparar datos para conectar los puntos
 brechas_zona <- participacion_zona %>%
   select(zona, sexo_grupo, tasa) %>%
   tidyr::pivot_wider(
@@ -183,21 +188,23 @@ brechas_zona <- participacion_zona %>%
     values_from = tasa
   ) %>%
   mutate(
-    brecha = Hombres - Mujeres
+    brecha = Hombres - Mujeres,
+    zona = factor(
+      zona,
+      levels = c("Urbana", "Rural")
+    )
   )
 
-# Ordenar las zonas para destacar la mayor brecha
-participacion_zona$zona <- factor(
-  participacion_zona$zona,
-  levels = c("Urbana", "Rural")
-)
+# Preparar datos para los puntos
+datos_g2 <- participacion_zona %>%
+  mutate(
+    zona = factor(
+      zona,
+      levels = c("Urbana", "Rural")
+    )
+  )
 
-brechas_zona$zona <- factor(
-  brechas_zona$zona,
-  levels = c("Urbana", "Rural")
-)
-
-# Crear el gráfico
+# Construir gráfico
 grafico_2 <- ggplot() +
 
   # Línea que representa la brecha
@@ -213,9 +220,9 @@ grafico_2 <- ggplot() +
     linewidth = 1.5
   ) +
 
-  # Puntos de participación por sexo
+  # Puntos por sexo
   geom_point(
-    data = participacion_zona,
+    data = datos_g2,
     aes(
       x = tasa,
       y = zona,
@@ -224,13 +231,13 @@ grafico_2 <- ggplot() +
     size = 4
   ) +
 
-  # Etiquetas con las tasas de participación
+  # Etiquetas de porcentajes
   geom_text(
-    data = participacion_zona,
+    data = datos_g2,
     aes(
       x = tasa,
       y = zona,
-      label = paste0(sprintf("%.1f", tasa), "%"),
+      label = sprintf("%.1f%%", tasa),
       color = sexo_grupo
     ),
     vjust = 2,
@@ -238,24 +245,20 @@ grafico_2 <- ggplot() +
     show.legend = FALSE
   ) +
 
-  # Destacar la brecha en puntos porcentuales
+  # Etiquetas de brechas
   geom_text(
     data = brechas_zona,
     aes(
       x = (Mujeres + Hombres) / 2,
       y = zona,
-      label = paste0(round(brecha, 1), " pp")
+      label = sprintf("%.1f pp", brecha)
     ),
     vjust = -1.2,
+    color = "#333333",
     size = 4
   ) +
 
-  scale_x_continuous(
-    limits = c(0, 85),
-    breaks = seq(0, 80, 20),
-    labels = function(x) paste0(x, "%")
-  ) +
-
+  # Colores del proyecto
   scale_color_manual(
     values = c(
       "Hombres" = "#347CA5",
@@ -263,6 +266,15 @@ grafico_2 <- ggplot() +
     )
   ) +
 
+  # Eje horizontal
+  scale_x_continuous(
+    limits = c(0, 85),
+    breaks = seq(0, 80, 20),
+    labels = function(x) paste0(x, "%"),
+    expand = expansion(mult = c(0.01, 0.02))
+  ) +
+
+  # Títulos y fuente
   labs(
     title = "La brecha de género en participación laboral es mayor en zonas rurales",
     subtitle = "Diferencia entre las tasas de hombres y mujeres, CASEN 2024",
@@ -275,19 +287,63 @@ grafico_2 <- ggplot() +
     )
   ) +
 
+  # Estilo visual
   theme_minimal(base_size = 13) +
+
   theme(
+    legend.position = "bottom",
+
     panel.grid.major.y = element_blank(),
     panel.grid.minor = element_blank(),
-    legend.position = "bottom",
-    plot.title = element_text(face = "bold")
+
+    panel.grid.major.x = element_line(
+      color = "#E5E5E5",
+      linewidth = 0.4
+    ),
+
+    axis.text.y = element_text(
+      size = 12,
+      color = "#333333"
+    ),
+
+    axis.text.x = element_text(
+      size = 11,
+      color = "#555555"
+    ),
+
+    axis.title.x = element_text(
+      size = 12,
+      margin = margin(t = 12)
+    ),
+
+    plot.title = element_text(
+      face = "bold",
+      size = 16,
+      color = "#000000",
+      margin = margin(b = 6)
+    ),
+
+    plot.subtitle = element_text(
+      face = "plain",
+      size = 12,
+      color = "#333333",
+      margin = margin(b = 12)
+    ),
+
+    plot.caption = element_text(
+      size = 9,
+      color = "#555555",
+      hjust = 0,
+      margin = margin(t = 12)
+    ),
+
+    plot.margin = margin(15, 20, 15, 15)
   )
 
-# Mostrar gráfico
-grafico_2
+# Mostrar gráfico 2
+print(grafico_2)
 
-# 5. Guardar gráfico 2
-
+# Guardar gráfico 2
 ggsave(
   filename = "resultados/01_graficos/grafico_02_participacion_urbano_rural.png",
   plot = grafico_2,
@@ -298,16 +354,22 @@ ggsave(
 )
 
 # 6. Gráfico 3: Cuidados y quehaceres domésticos
+# Razones de inactividad por sexo y zona
 
+# Preparar los datos
 datos_g3 <- cuidados_zona %>%
   mutate(
-    zona = factor(zona, levels = c("Urbana", "Rural")),
+    zona = factor(
+      zona,
+      levels = c("Urbana", "Rural")
+    ),
     sexo_grupo = factor(
       sexo_grupo,
       levels = c("Hombres", "Mujeres")
     )
   )
 
+# Construir gráfico
 grafico_3 <- ggplot(
   datos_g3,
   aes(
@@ -316,13 +378,14 @@ grafico_3 <- ggplot(
     fill = sexo_grupo
   )
 ) +
+
   # Barras horizontales
   geom_col(
     position = position_dodge(width = 0.7),
     width = 0.6
   ) +
 
-  # Intervalos de confianza
+  # Intervalos de confianza del 95%
   geom_errorbar(
     aes(
       xmin = porcentaje_low,
@@ -332,29 +395,23 @@ grafico_3 <- ggplot(
     position = position_dodge(width = 0.7),
     width = 0.12,
     linewidth = 0.5,
-    color = "grey25"
+    color = "#333333"
   ) +
 
-  # Etiquetas a la derecha de los intervalos
+  # Etiquetas de porcentajes
   geom_text(
     aes(
       x = porcentaje_upp + 1,
-      label = paste0(
-        sprintf("%.1f", porcentaje), "%"
-      )
+      label = sprintf("%.1f%%", porcentaje)
     ),
     position = position_dodge(width = 0.7),
     hjust = 0,
     size = 3.8,
-    inherit.aes = TRUE
+    color = "#333333",
+    show.legend = FALSE
   ) +
 
-  scale_x_continuous(
-    limits = c(0, 50),
-    breaks = seq(0, 50, 10),
-    labels = function(x) paste0(x, "%")
-  ) +
-
+  # Colores del proyecto
   scale_fill_manual(
     values = c(
       "Hombres" = "#347CA5",
@@ -362,9 +419,18 @@ grafico_3 <- ggplot(
     )
   ) +
 
+  # Eje horizontal
+  scale_x_continuous(
+    limits = c(0, 50),
+    breaks = seq(0, 50, 10),
+    labels = function(x) paste0(x, "%"),
+    expand = expansion(mult = c(0.01, 0.02))
+  ) +
+
+  # Títulos y fuente
   labs(
-    title ="Razones declaradas para no buscar empleo por sexo y zona",
-    subtitle ="El cuidado y las tareas domésticas pesan más entre las mujeres rurales.",
+    title = "Razones declaradas para no buscar empleo por sexo y zona",
+    subtitle = "El cuidado y las tareas domésticas pesan más entre las mujeres rurales.",
     x = "Porcentaje de personas inactivas (%)",
     y = NULL,
     fill = "Sexo",
@@ -375,24 +441,63 @@ grafico_3 <- ggplot(
     )
   ) +
 
+  # Estilo visual
   theme_minimal(base_size = 13) +
+
   theme(
+    legend.position = "bottom",
+
     panel.grid.major.y = element_blank(),
     panel.grid.minor = element_blank(),
-    legend.position = "bottom",
-    plot.title = element_text(face = "bold"),
+
+    panel.grid.major.x = element_line(
+      color = "#E5E5E5",
+      linewidth = 0.4
+    ),
+
+    axis.text.y = element_text(
+      size = 12,
+      color = "#333333"
+    ),
+
+    axis.text.x = element_text(
+      size = 11,
+      color = "#555555"
+    ),
+
+    axis.title.x = element_text(
+      size = 12,
+      margin = margin(t = 12)
+    ),
+
+    plot.title = element_text(
+      face = "bold",
+      size = 16,
+      color = "#000000",
+      margin = margin(b = 6)
+    ),
+
+    plot.subtitle = element_text(
+      face = "plain",
+      size = 12,
+      color = "#333333",
+      margin = margin(b = 12)
+    ),
+
     plot.caption = element_text(
       size = 9,
-      hjust = 0
+      color = "#555555",
+      hjust = 0,
+      margin = margin(t = 12)
     ),
+
     plot.margin = margin(15, 20, 15, 15)
   )
 
-# Mostrar gráfico
-grafico_3
+# Mostrar gráfico 3
+print(grafico_3)
 
-# 7. Guardar gráfico 3
-
+# Guardar gráfico 3
 ggsave(
   filename = "resultados/01_graficos/grafico_03_cuidados_inactividad.png",
   plot = grafico_3,
@@ -402,116 +507,199 @@ ggsave(
   bg = "white"
 )
 
-# 8. Gráfico 4: Diferencias rural-urbana en razones de cuidado y quehaceres domésticos
+# 8. Gráfico 4: Razones de las mujeres para no buscar empleo
+# Comparación de porcentajes rurales y urbanos
 
-# Cargar resultados consolidados
-brechas_cuidado <- read.csv(
-  "datos/02_datos_consolidados/brechas_cuidado.csv"
-)
-
-# Ordenar categorías
-datos_g4 <- brechas_cuidado %>%
+# Preparar los datos
+datos_g4 <- tipos_cuidado %>%
+  filter(sexo_grupo == "Mujeres") %>%
+  pivot_longer(
+    cols = c(ninos, mayores, familiares, hogar),
+    names_to = "motivo",
+    values_to = "porcentaje"
+  ) %>%
   mutate(
-    razon = factor(
-      razon,
+    # Error estándar por motivo
+    se = case_when(
+      motivo == "ninos" ~ ninos_se,
+      motivo == "mayores" ~ mayores_se,
+      motivo == "familiares" ~ familiares_se,
+      motivo == "hogar" ~ hogar_se
+    ),
+
+    # Etiquetas
+    motivo = recode(
+      motivo,
+      "ninos" = "Cuidado de niños/as",
+      "mayores" = "Cuidado de personas mayores",
+      "familiares" = "Cuidado de otros familiares",
+      "hogar" = "Quehaceres del hogar"
+    ),
+
+    # Orden de los motivos
+    motivo = factor(
+      motivo,
       levels = c(
         "Cuidado de otros familiares",
         "Cuidado de personas mayores",
         "Cuidado de niños/as",
         "Quehaceres del hogar"
       )
-    )
+    ),
+
+    # Rural arriba y urbana abajo
+    zona = factor(
+      zona,
+      levels = c("Urbana", "Rural")
+    ),
+
+    # Intervalos de confianza aproximados del 95%
+    ic_inferior = pmax(0, porcentaje - 1.96 * se),
+    ic_superior = porcentaje + 1.96 * se,
+
+    # Etiquetas de porcentajes
+    etiqueta = sprintf("%.1f%%", porcentaje)
   )
 
-# Crear gráfico divergente
+# Construir gráfico
 grafico_4 <- ggplot(
   datos_g4,
-  aes(x = diferencia, y = razon)
+  aes(
+    x = motivo,
+    y = porcentaje,
+    fill = zona
+  )
 ) +
-  # Línea vertical en cero
-  geom_vline(
-    xintercept = 0,
-    color = "grey40",
-    linewidth = 0.7
-  ) +
 
-  # Barras divergentes
+  # Barras agrupadas
   geom_col(
-    aes(fill = diferencia > 0),
-    width = 0.55
+    position = position_dodge(width = 0.75),
+    width = 0.65
   ) +
 
   # Intervalos de confianza del 95%
   geom_errorbar(
     aes(
-      xmin = ic_inferior,
-      xmax = ic_superior
+      ymin = ic_inferior,
+      ymax = ic_superior
     ),
-    orientation = "y",
+    position = position_dodge(width = 0.75),
     width = 0.15,
-    linewidth = 0.7,
-    color = "grey20"
+    linewidth = 0.6,
+    color = "#333333"
   ) +
 
-  # Etiquetas de diferencias
+  # Etiquetas de porcentajes
   geom_text(
     aes(
-      x = ifelse(
-        diferencia >= 0,
-        ic_superior + 0.3,
-        ic_inferior - 0.3
-      ),
-      label = sprintf("%+.2f pp", diferencia),
-      hjust = ifelse(diferencia >= 0, 0, 1)
+      y = ic_superior + 0.45,
+      label = etiqueta
     ),
-    size = 3.8
+    position = position_dodge(width = 0.75),
+    hjust = 0,
+    size = 3.8,
+    color = "#333333"
   ) +
 
+  # Barras horizontales
+  coord_flip(clip = "off") +
+
+  # Colores del proyecto
   scale_fill_manual(
     values = c(
-      "TRUE" = "#C15C86",
-      "FALSE" = "#347CA5"
+      "Rural" = "#C15C86",
+      "Urbana" = "#347CA5"
     ),
-    guide = "none"
+    breaks = c("Rural", "Urbana")
   ) +
 
-  scale_x_continuous(
-    limits = c(-4, 12),
-    breaks = seq(-4, 12, 2)
+  # Escala de porcentajes
+  scale_y_continuous(
+    limits = c(0, 27),
+    breaks = seq(0, 25, 5),
+    labels = function(x) paste0(x, "%"),
+    expand = expansion(mult = c(0, 0))
   ) +
 
+  # Títulos y fuente
   labs(
-    title = "Razones para no buscar empleo: mujeres rurales menos urbanas",
-    subtitle = "Los quehaceres del hogar destacan en la brecha territorial",
-    x = "Diferencia en puntos porcentuales",
-    y = NULL,
-    caption = paste0(
-      "Valores positivos: mayor proporción rural; negativos: mayor proporción urbana.\n",
-      "Chile, mujeres inactivas de 15 años o más. ",
-      "Fuente: CASEN 2024. Elaboración propia. IC del 95%."
+    title = "Razones de las mujeres para no buscar empleo, según zona",
+    subtitle = paste0(
+      "Los quehaceres del hogar presentan la mayor brecha rural-urbana: ",
+      "8,66 puntos porcentuales"
+    ),
+    x = NULL,
+    y = "Porcentaje de mujeres inactivas (%)",
+    fill = "Zona",
+    caption = paste(
+      "Chile, mujeres inactivas de 15 años o más.",
+      "Fuente: CASEN 2024. Elaboración propia.",
+      "IC del 95% aproximados (±1,96 EE)."
     )
   ) +
 
+  # Estilo visual unificado
   theme_minimal(base_size = 13) +
+
   theme(
+    legend.position = "bottom",
+    legend.title = element_blank(),
+
     panel.grid.major.y = element_blank(),
     panel.grid.minor = element_blank(),
-    plot.title = element_text(face = "bold"),
+
+    panel.grid.major.x = element_line(
+      color = "#E5E5E5",
+      linewidth = 0.4
+    ),
+
+    axis.text.y = element_text(
+      size = 12,
+      color = "#333333"
+    ),
+
+    axis.text.x = element_text(
+      size = 11,
+      color = "#555555"
+    ),
+
+    axis.title.x = element_text(
+      size = 12,
+      margin = margin(t = 12)
+    ),
+
+    plot.title = element_text(
+      face = "bold",
+      size = 16,
+      color = "#000000",
+      margin = margin(b = 6)
+    ),
+
+    plot.subtitle = element_text(
+      face = "plain",
+      size = 12,
+      color = "#333333",
+      margin = margin(b = 12)
+    ),
+
     plot.caption = element_text(
       size = 9,
-      hjust = 0
-    )
+      color = "#555555",
+      hjust = 0,
+      margin = margin(t = 12)
+    ),
+
+    plot.margin = margin(15, 20, 15, 15)
   )
 
-# Mostrar gráfico
-grafico_4
+# Mostrar gráfico 4
+print(grafico_4)
 
 # 9. Guardar gráfico 4
-
 ggsave(
   filename = "resultados/01_graficos/grafico_04_diferencias_cuidado.png",
   plot = grafico_4,
-  width = 10,
+  width = 9,
   height = 5,
   dpi = 300,
   bg = "white"
