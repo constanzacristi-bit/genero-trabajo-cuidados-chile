@@ -40,25 +40,25 @@ Estos resultados permiten acotar la evidencia previa, la principal diferencia te
 ## Organización del Repositorio 
 El repositorio está organizado para facilitar el desarrollo y la reproducibilidad del análisis, siguiendo las distintas etapas del procesamiento y visualización de datos.
 
+```text
 trabajo_final_vd/
-│
 ├── datos/
 │   ├── 01_datos_crudos/
 │   └── 02_datos_consolidados/
-│
 ├── scripts/
 │   ├── 01_preparacion.R
 │   ├── 02_indicadores.R
-│   └── 03_visualizaciones.R
-│
+│   ├── 03_visualizaciones.R
+│   └── 04_validacion.R
 ├── resultados/
 │   ├── 01_graficos/
 │   └── 02_tablas/
-│
 ├── informe_final/
+├── docs/
 ├── README.md
 ├── .gitignore
 └── trabajo_final_vd.Rproj
+```
 
 datos/01_datos_crudos/: destinada a las bases originales. Los microdatos de CASEN no se publican en el repositorio.
 
