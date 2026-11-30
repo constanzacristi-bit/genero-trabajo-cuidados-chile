@@ -519,7 +519,7 @@ datos_g4 <- tipos_cuidado %>%
     values_to = "porcentaje"
   ) %>%
   mutate(
-    # Error estándar por motivo
+    # Error estándar correspondiente a cada motivo
     se = case_when(
       motivo == "ninos" ~ ninos_se,
       motivo == "mayores" ~ mayores_se,
@@ -527,7 +527,7 @@ datos_g4 <- tipos_cuidado %>%
       motivo == "hogar" ~ hogar_se
     ),
 
-    # Etiquetas
+    # Etiquetas de los motivos
     motivo = recode(
       motivo,
       "ninos" = "Cuidado de niños/as",
@@ -536,7 +536,7 @@ datos_g4 <- tipos_cuidado %>%
       "hogar" = "Quehaceres del hogar"
     ),
 
-    # Orden de los motivos
+    # Orden: quehaceres del hogar arriba
     motivo = factor(
       motivo,
       levels = c(
@@ -547,7 +547,7 @@ datos_g4 <- tipos_cuidado %>%
       )
     ),
 
-    # Rural arriba y urbana abajo
+    # Mujeres rurales arriba y urbanas abajo
     zona = factor(
       zona,
       levels = c("Urbana", "Rural")
@@ -555,9 +555,9 @@ datos_g4 <- tipos_cuidado %>%
 
     # Intervalos de confianza aproximados del 95%
     ic_inferior = pmax(0, porcentaje - 1.96 * se),
-    ic_superior = porcentaje + 1.96 * se,
+    ic_superior = pmin(100, porcentaje + 1.96 * se),
 
-    # Etiquetas de porcentajes
+    # Etiquetas con un decimal
     etiqueta = sprintf("%.1f%%", porcentaje)
   )
 
@@ -577,7 +577,7 @@ grafico_4 <- ggplot(
     width = 0.65
   ) +
 
-  # Intervalos de confianza del 95%
+  # Intervalos de confianza aproximados del 95%
   geom_errorbar(
     aes(
       ymin = ic_inferior,
@@ -589,7 +589,7 @@ grafico_4 <- ggplot(
     color = "#333333"
   ) +
 
-  # Etiquetas de porcentajes
+  # Etiquetas fuera de los intervalos
   geom_text(
     aes(
       y = ic_superior + 0.45,
@@ -615,7 +615,7 @@ grafico_4 <- ggplot(
 
   # Escala de porcentajes
   scale_y_continuous(
-    limits = c(0, 27),
+    limits = c(0, 28),
     breaks = seq(0, 25, 5),
     labels = function(x) paste0(x, "%"),
     expand = expansion(mult = c(0, 0))
@@ -624,17 +624,19 @@ grafico_4 <- ggplot(
   # Títulos y fuente
   labs(
     title = "Razones de las mujeres para no buscar empleo, según zona",
+
     subtitle = paste0(
-      "Los quehaceres del hogar presentan la mayor brecha rural-urbana: ",
+      "Los quehaceres del hogar presentan la mayor brecha rural-urbana:\n",
       "8,66 puntos porcentuales"
     ),
+
     x = NULL,
     y = "Porcentaje de mujeres inactivas (%)",
     fill = "Zona",
-    caption = paste(
-      "Chile, mujeres inactivas de 15 años o más.",
-      "Fuente: CASEN 2024. Elaboración propia.",
-      "IC del 95% aproximados (±1,96 EE)."
+
+    caption = paste0(
+      "Chile, mujeres inactivas de 15 años o más.\n",
+      "Fuente: CASEN 2024. Elaboración propia. IC del 95%."
     )
   ) +
 
@@ -668,6 +670,11 @@ grafico_4 <- ggplot(
       margin = margin(t = 12)
     ),
 
+    axis.title.y = element_text(
+      size = 12,
+      margin = margin(r = 12)
+    ),
+
     plot.title = element_text(
       face = "bold",
       size = 16,
@@ -679,6 +686,7 @@ grafico_4 <- ggplot(
       face = "plain",
       size = 12,
       color = "#333333",
+      lineheight = 1.2,
       margin = margin(b = 12)
     ),
 
@@ -686,10 +694,11 @@ grafico_4 <- ggplot(
       size = 9,
       color = "#555555",
       hjust = 0,
+      lineheight = 1.2,
       margin = margin(t = 12)
     ),
 
-    plot.margin = margin(15, 20, 15, 15)
+    plot.margin = margin(15, 25, 15, 15)
   )
 
 # Mostrar gráfico 4
@@ -700,8 +709,7 @@ ggsave(
   filename = "resultados/01_graficos/grafico_04_diferencias_cuidado.png",
   plot = grafico_4,
   width = 9,
-  height = 5,
+  height = 5.5,
   dpi = 300,
   bg = "white"
 )
-
