@@ -23,6 +23,7 @@ tipos_cuidado <- read.csv(
 )
 
 # 3. Gráfico 1: Brecha nacional de participación laboral
+# Puntos con intervalos de confianza del 95%
 
 datos_g1 <- participacion_nacional %>%
   mutate(
@@ -32,35 +33,51 @@ datos_g1 <- participacion_nacional %>%
     )
   )
 
+# Calcular brecha nacional
+brecha_nacional <- datos_g1 %>%
+  summarise(
+    brecha = tasa[sexo_grupo == "Hombres"] -
+      tasa[sexo_grupo == "Mujeres"]
+  ) %>%
+  pull(brecha)
+
+# Construir gráfico
 grafico_1 <- ggplot(
   datos_g1,
-  aes(x = tasa, y = sexo_grupo, color = sexo_grupo)
+  aes(
+    x = tasa,
+    y = sexo_grupo,
+    color = sexo_grupo
+  )
 ) +
+
   # Intervalos de confianza del 95%
   geom_errorbar(
-    aes(xmin = tasa_low, xmax = tasa_upp),
+    aes(
+      xmin = tasa_low,
+      xmax = tasa_upp
+    ),
     orientation = "y",
     width = 0.12,
-    linewidth = 0.7
+    linewidth = 0.9
   ) +
 
-  # Puntos
-  geom_point(size = 4) +
+  geom_point(
+    size = 2.5,
+    shape = 16
+  ) +
 
-  # Etiquetas
+  # Etiquetas de porcentajes
   geom_text(
-    aes(label = paste0(round(tasa, 1), "%")),
-    hjust = -0.5,
-    color = "black",
-    size = 4.2
+    aes(
+      label = sprintf("%.1f%%", tasa)
+    ),
+    hjust = -0.4,
+    color = "#333333",
+    size = 4.5
   ) +
 
-  scale_x_continuous(
-    limits = c(0, 85),
-    breaks = seq(0, 80, 20),
-    labels = function(x) paste0(x, "%")
-  ) +
-
+  # Colores del proyecto
   scale_color_manual(
     values = c(
       "Hombres" = "#347CA5",
@@ -68,40 +85,91 @@ grafico_1 <- ggplot(
     )
   ) +
 
+  # Eje horizontal
+  scale_x_continuous(
+    limits = c(0, 85),
+    breaks = seq(0, 80, 20),
+    labels = function(x) paste0(x, "%"),
+    expand = expansion(mult = c(0.01, 0.02))
+  ) +
+
+  # Títulos y fuente
   labs(
     title = "La participación laboral masculina supera a la femenina",
-    subtitle = "Brecha nacional: 19,6 puntos porcentuales",
+    subtitle = paste0(
+      "Brecha nacional: ",
+      sprintf("%.1f", brecha_nacional),
+      " puntos porcentuales"
+    ),
     x = "Tasa de participación laboral (%)",
     y = NULL,
     caption = paste(
       "Chile, población de 15 años o más.",
       "Fuente: CASEN 2024. Elaboración propia.",
-      "Intervalos de confianza del 95%."
+      "Barras horizontales: IC del 95%."
     )
   ) +
 
+  # Estilo visual
   theme_minimal(base_size = 13) +
+
   theme(
     legend.position = "none",
+
     panel.grid.major.y = element_blank(),
     panel.grid.minor = element_blank(),
-    plot.title = element_text(face = "bold"),
+
+    panel.grid.major.x = element_line(
+      color = "#E5E5E5",
+      linewidth = 0.4
+    ),
+
+    axis.text.y = element_text(
+      size = 12,
+      color = "#333333"
+    ),
+
+    axis.text.x = element_text(
+      size = 11,
+      color = "#555555"
+    ),
+
+    axis.title.x = element_text(
+      size = 12,
+      margin = margin(t = 12)
+    ),
+
+    plot.title = element_text(
+      face = "bold",
+      size = 15,
+      margin = margin(b = 8)
+    ),
+
+    plot.subtitle = element_text(
+      size = 12,
+      color = "#555555",
+      margin = margin(b = 16)
+    ),
+
     plot.caption = element_text(
       size = 9,
-      hjust = 0
-    )
+      color = "#555555",
+      hjust = 0,
+      margin = margin(t = 16)
+    ),
+
+    plot.margin = margin(15, 20, 15, 15)
   )
 
-# Mostrar gráfico
-grafico_1
+# Mostrar gráfico 1
+print(grafico_1)
 
 # Guardar gráfico 1
-
 ggsave(
   filename = "resultados/01_graficos/grafico_01_participacion_nacional.png",
   plot = grafico_1,
   width = 9,
-  height = 3.5,
+  height = 3.2,
   dpi = 300,
   bg = "white"
 )
@@ -295,8 +363,8 @@ grafico_3 <- ggplot(
   ) +
 
   labs(
-    title = "El cuidado y las tareas domésticas pesan más entre las mujeres rurales",
-    subtitle = "Razones declaradas para no buscar empleo por sexo y zona",
+    title ="Razones declaradas para no buscar empleo por sexo y zona",
+    subtitle ="El cuidado y las tareas domésticas pesan más entre las mujeres rurales.",
     x = "Porcentaje de personas inactivas (%)",
     y = NULL,
     fill = "Sexo",
@@ -413,8 +481,8 @@ grafico_4 <- ggplot(
   ) +
 
   labs(
-    title = "Los quehaceres del hogar destacan en la brecha territorial",
-    subtitle = "Razones para no buscar empleo: mujeres rurales menos urbanas",
+    title = "Razones para no buscar empleo: mujeres rurales menos urbanas",
+    subtitle = "Los quehaceres del hogar destacan en la brecha territorial",
     x = "Diferencia en puntos porcentuales",
     y = NULL,
     caption = paste0(
