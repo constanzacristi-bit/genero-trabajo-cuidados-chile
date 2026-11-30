@@ -1,6 +1,3 @@
-# Contexto y Agradecimientos
-Este proyecto se enmarca en el trabajo final del curso de Visualización de Datos Ambientales de la Facultad de Agronomía y Sistemas Naturales de la Pontificia Universidad Católica. Para su desarrollo, se agradece especialmente la inspiración de los repositorios y el sitio web de Bastián Olea (https://github.com/bastianolea), cuyos trabajos sobre análisis y visualización de datos en R para Chile, brechas de género y otras temáticas sociales han servido como un valioso referente metodológico y visual.
-
 # Brechas de género en la participación laboral y las responsabilidades de cuidado: diferencias entre zonas urbanas y rurales de Chile.
 Las brechas de género en la participación laboral constituyen un desafío crucial para la equidad económica en Chile. Si bien la evidencia nacional muestra que la distribución desigual del trabajo no remunerado y de cuidados restringe la inserción laboral de las mujeres, los promedios nacionales pueden ocultar diferencias importantes entre zonas urbanas y rurales del país.  ¿Qué ocurre cuándo comparamos estas diferencias territoriales?  ¿Se mantienen las mismas brechas? 
 
@@ -36,6 +33,25 @@ Estos resultados permiten acotar la evidencia previa, la principal diferencia te
 
 ## Metodología
 
+## Diccionario de datos
+
+El proyecto incorpora un diccionario que documenta las variables originales de CASEN 2024, las variables derivadas y los indicadores utilizados en las visualizaciones.
+
+El diccionario especifica la descripción, origen, tipo, unidad, valores esperados, universo y tratamiento de valores faltantes de cada variable.
+
+**[Consultar diccionario de datos](datos/diccionario_variables.csv)**
+
+El diccionario se genera mediante scripts/05_diccionario.R.
+
+## Validación y calidad de los datos
+
+Se implementaron procedimientos de validación estructural, de contenido, de dominio y de valores faltantes para comprobar la consistencia de las variables e indicadores del proyecto.
+
+Los controles ejecutados cumplieron las reglas definidas. Estos resultados verifican consistencia interna, pero no constituyen una comprobación independiente de todas las estimaciones estadísticas.
+
+**[Consultar resultados de validación](resultados/validacion_calidad.csv)**
+
+El procedimiento está documentado en scripts/04_validacion_proyecto.R.
 
 ## Organización del Repositorio 
 El repositorio está organizado para facilitar el desarrollo y la reproducibilidad del análisis, siguiendo las distintas etapas del procesamiento y visualización de datos.
@@ -96,3 +112,6 @@ Comuna de residencia.
 Se considerarán los factores de expansión y las limitaciones de representatividad de CASEN para realizar e interpretar las comparaciones territoriales. 
 
 La base de datos de CASEN 2024 se puede descargar en el siguiente enlace https://bidat.gob.cl/details/ficha/dataset/base-de-datos-casen-2024
+
+# Contexto y Agradecimientos
+Este proyecto se enmarca en el trabajo final del curso de Visualización de Datos Ambientales de la Facultad de Agronomía y Sistemas Naturales de la Pontificia Universidad Católica. Para su desarrollo, se agradece especialmente la inspiración de los repositorios y el sitio web de Bastián Olea (https://github.com/bastianolea), cuyos trabajos sobre análisis y visualización de datos en R para Chile, brechas de género y otras temáticas sociales han servido como un valioso referente metodológico y visual.
