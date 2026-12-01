@@ -175,5 +175,16 @@ Dado que este proyecto forma parte de mi aprendizaje en R, RStudio y GitHub, son
 
 **Retroalimentación:** Este proyecto forma parte de mi proceso de aprendizaje en R y visualización de datos. Cualquier comentario, pregunta o sugerencia de mejora es bienvenido y puede compartirse abriendo una Issue en este repositorio.
 
+**Uso de inteligencia artificial:** Durante el desarrollo de este proyecto se utilizó ChatGPT (OpenAI) como herramienta de apoyo para el aprendizaje de R, la elaboración y depuración de código, la resolución de errores de programación y la comprensión de procedimientos de análisis y visualización de datos. Su utilización formó parte de un proceso de aprendizaje práctico, en el que el código y los resultados fueron revisados y ejecutados en RStudio.
 
+## Licencia y reutilización
 
+Este repositorio tiene fines académicos, educativos y de sensibilización sobre las brechas de género en Chile. Sus materiales originales se ponen a disposición para fomentar el aprendizaje, la investigación y la difusión del conocimiento.
+
+### Se aplican las siguientes licencias: 
+* **Textos, gráficos y visualizaciones originales:** Bajo licencia [Creative Commons Atribución-NoComercial 4.0 Internacional (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/deed.es).
+* **Código y scripts en R:** Bajo licencia [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/).
+
+**Condiciones de atribución:** Al reutilizar estos materiales, se solicita citar como fuente el repositorio [`constanzacristi-bit/genero-trabajo-cuidados-chile`](https://github.com/constanzacristi-bit/genero-trabajo-cuidados-chile), conservar los avisos de licencia correspondientes e indicar si se realizaron modificaciones.
+
+*Nota sobre material de terceros:* Los microdatos originales de la Encuesta CASEN 2024 y demás recursos externos referenciados no están cubiertos por estas licencias y se rigen por los términos de uso establecidos por sus respectivas instituciones de origen.
