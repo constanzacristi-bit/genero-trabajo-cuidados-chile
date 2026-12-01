@@ -1,75 +1,93 @@
+
 ---
 title: "Brechas de género en la participación laboral y las responsabilidades de cuidado"
 subtitle: "Diferencias entre zonas urbanas y rurales de Chile"
+lang: es
 format:
   html:
     theme: cosmo
+    css: estilos.css
     toc: true
-    toc-title: "Contenido"
+    toc-location: right
+    toc-title: "Explorar el informe"
     toc-depth: 2
+    smooth-scroll: true
     fig-align: center
 editor: visual
 ---
 
 ## Introducción
 
-Las brechas de género en la participación laboral constituyen un desafío para la equidad económica en Chile. Aunque los promedios nacionales permiten dimensionar estas desigualdades, pueden ocultar diferencias relevantes entre zonas urbanas y rurales.
+Las brechas de género en la participación laboral constituyen un desafío para la equidad económica en Chile. Sin embargo, los promedios nacionales pueden ocultar diferencias importantes entre zonas urbanas y rurales.
 
-A partir de los microdatos de la Encuesta de Caracterización Socioeconómica Nacional (CASEN) 2024, este proyecto explora las brechas de participación laboral según sexo y territorio, y examina la importancia de los cuidados y quehaceres domésticos entre los motivos declarados para no buscar empleo.
+A partir de los microdatos de la Encuesta de Caracterización Socioeconómica Nacional (CASEN) 2024, este proyecto explora cómo varían estas desigualdades según sexo y territorio, y examina los cuidados y quehaceres domésticos entre los motivos declarados para no buscar empleo.
 
-## Pregunta principal
+::: {.callout-note appearance="simple"}
+## La pregunta que guía esta exploración
 
-¿Cómo varía la brecha de género en la participación laboral entre zonas urbanas y rurales de Chile, y qué importancia tienen las responsabilidades de cuidado entre las razones declaradas para no buscar empleo?
+¿Cómo varía la brecha de género en la participación laboral entre zonas urbanas y rurales de Chile, y qué importancia tienen las responsabilidades de cuidado entre los motivos declarados para no buscar empleo?
+:::
 
-## Preguntas exploratorias
+## Una historia en cuatro visualizaciones
 
-1. ¿Qué revelan los promedios nacionales sobre las brechas de género en la participación laboral?
-2. ¿Cómo varían estas brechas entre zonas urbanas y rurales?
-3. ¿Existen diferencias de género y territoriales en las razones declaradas para no buscar empleo?
-4. ¿Qué importancia tienen las responsabilidades de cuidado y los quehaceres domésticos entre estas razones?
+### 01 · El punto de partida: la participación nacional
 
-## Resultados y visualizaciones
+¿Cómo se distribuye la participación laboral entre hombres y mujeres en Chile?
 
-### 1. Participación laboral a nivel nacional
+![](images/grafico_01_participacion_nacional.png){width="80%" fig-align="center" fig-alt="Gráfico de puntos que compara la participación laboral nacional: hombres 73,1 % y mujeres 53,5 %. La brecha es de 19,7 puntos porcentuales."}
 
-![](images/grafico_01_participacion_nacional.png){width="80%" fig-align="center"}
+La brecha nacional invita a observar qué ocurre cuando incorporamos una nueva dimensión: **el territorio**.
 
-**En síntesis:** Las diferencias nacionales plantean la necesidad de examinar cómo cambia esta desigualdad entre territorios.
+---
 
-### 2. Participación laboral en zonas urbanas y rurales
+### 02 · La dimensión territorial
 
-![](images/grafico_02_participacion_urbano_rural.png){width="80%" fig-align="center"}
+¿Se mantiene la misma desigualdad de participación laboral cuando comparamos zonas urbanas y rurales?
 
-**En síntesis:** La mayor brecha rural abre una nueva pregunta: ¿qué diferencias existen en los motivos declarados para no buscar empleo?
+![](images/grafico_02_participacion_urbano_rural.png){width="80%" fig-align="center" fig-alt="Comparación de participación laboral por sexo y zona. La brecha entre hombres y mujeres es de 28,3 puntos porcentuales en zonas rurales y 18,7 en zonas urbanas."}
 
-### 3. Cuidados y quehaceres domésticos entre los motivos para no buscar empleo
+La mayor brecha rural plantea una nueva pregunta: **¿qué diferencias existen en los motivos declarados para no buscar empleo?**
 
-![](images/grafico_03_cuidados_inactividad.png){width="80%" fig-align="center"}
+---
 
-**En síntesis:** Los cuidados y quehaceres domésticos muestran una marcada desigualdad de género en ambos territorios.
+### 03 · Los cuidados y quehaceres domésticos
 
-### 4. Motivos para no buscar empleo entre mujeres urbanas y rurales
+Entre las personas económicamente inactivas, ¿quiénes declaran con mayor frecuencia motivos relacionados con cuidados y quehaceres del hogar?
 
-![](images/grafico_04_diferencias_cuidado.png){width="80%" fig-align="center"}
+![](images/grafico_03_cuidados_inactividad.png){width="80%" fig-align="center" fig-alt="Gráfico de barras horizontales de motivos relacionados con cuidados y quehaceres domésticos entre personas inactivas. Mujeres rurales 40,6 %, mujeres urbanas 32,4 %, hombres rurales 5,0 % y hombres urbanos 3,5 %."}
 
-**En síntesis:** Los quehaceres del hogar destacan como la principal diferencia territorial entre los motivos analizados.
+Estos motivos son declarados con mayor frecuencia por mujeres en ambos territorios. Pero **¿qué motivos específicos presentan las mayores diferencias entre mujeres urbanas y rurales?**
 
-## Reflexiones finales
+---
 
-Los resultados muestran que la desigualdad de género en la participación laboral varía según el territorio, con una brecha más pronunciada en las zonas rurales.
+### 04 · ¿Qué motivos diferencian a las mujeres rurales y urbanas?
 
-Entre las personas económicamente inactivas, los motivos relacionados con cuidados y quehaceres domésticos son declarados con mayor frecuencia por mujeres. En particular, los quehaceres del hogar presentan la mayor diferencia rural-urbana entre los motivos analizados.
+Al distinguir los motivos específicos declarados por las mujeres inactivas, aparecen diferencias relevantes entre territorios.
 
-Estos hallazgos destacan la importancia de considerar conjuntamente las dimensiones de género y territorio al estudiar la participación laboral. Sin embargo, el carácter descriptivo del análisis no permite establecer relaciones causales entre las responsabilidades de cuidado y las brechas observadas.
+![](images/grafico_04_diferencias_cuidado.png){width="80%" fig-align="center" fig-alt="Comparación de cuatro motivos para no buscar empleo entre mujeres inactivas urbanas y rurales: cuidado de niños, personas mayores, otros familiares y quehaceres del hogar. La mayor diferencia rural-urbana corresponde a los quehaceres del hogar."}
+
+**El hallazgo central:** Las diferencias territoriales no son iguales para todos los motivos de inactividad. Los quehaceres del hogar destacan especialmente entre las mujeres rurales.
+
+---
+
+## ¿Qué nos muestran estos resultados?
+
+La desigualdad de género en la participación laboral presenta una dimensión territorial relevante: **la brecha es más pronunciada en las zonas rurales**.
+
+Entre las personas económicamente inactivas, las mujeres declaran motivos relacionados con el cuidado y los quehaceres domésticos en una proporción considerablemente mayor que los hombres, tanto en zonas urbanas como rurales. Al distinguir los motivos específicos entre las mujeres, los quehaceres del hogar presentan la mayor diferencia territorial, con una proporción más elevada en las zonas rurales.
+
+Estos resultados resaltan la importancia de estudiar conjuntamente género y territorio. No obstante, se trata de un análisis descriptivo que no permite establecer relaciones causales.
 
 ## Conceptos clave
 
 - **Participación laboral:** Proporción de personas de 15 años o más que forman parte de la fuerza de trabajo, ya sea porque están ocupadas o desocupadas.
-- **Población económicamente inactiva:** Personas que no se encuentran ocupadas ni desocupadas, según la clasificación de condición de actividad utilizada en CASEN.
+- **Población económicamente inactiva:** Personas que no se encuentran ocupadas ni desocupadas, según la clasificación de actividad económica utilizada en CASEN.
 - **Puntos porcentuales (pp):** Unidad que expresa la diferencia absoluta entre dos porcentajes.
-- **Intervalo de confianza del 95 %:** Intervalo estimado a partir de los datos muestrales mediante un procedimiento estadístico con una cobertura nominal del 95 %.
+- **Intervalo de confianza del 95 %:** Intervalo estimado mediante un procedimiento estadístico con una cobertura nominal del 95 %.
 
-## Nota metodológica y fuente de datos
+## Metodología y fuentes
+
+### Nota metodológica
 
 El análisis utiliza los microdatos de CASEN 2024, considerando a la población de 15 años o más.
 
@@ -79,7 +97,7 @@ Las estimaciones incorporan los factores de expansión, estratos y unidades prim
 
 El procesamiento de los datos, la definición de variables y los controles de calidad se encuentran documentados en el [repositorio del proyecto](https://github.com/constanzacristi-bit/genero-trabajo-cuidados-chile), junto con el diccionario de datos y los scripts utilizados.
 
-## Metodología y fuentes
+### Fuente de datos y trazabilidad
 
 Los microdatos utilizados corresponden al recurso **[Base de datos Casen 2024 R](https://bidat.gob.cl/details/ficha/dato/base-de-datos-casen-2024-r)**, disponible en formato RDATA en el Banco Integrado de Datos (BIDAT) del Ministerio de Desarrollo Social y Familia de Chile.
 
@@ -87,5 +105,4 @@ Para su procesamiento, la base se almacenó localmente como `datos/01_datos_crud
 
 Los microdatos originales no se incluyen en el repositorio debido al tamaño del archivo.
 
-### Nota metodológica
-Encuesta CASEN 2024, Ministerio de Desarrollo Social y Familia. Elaboración propia.
+**Fuente:** Encuesta CASEN 2024, Ministerio de Desarrollo Social y Familia. Elaboración propia.

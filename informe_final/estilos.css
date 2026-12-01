@@ -1,0 +1,118 @@
+
+/* Identidad visual del informe CASEN 2024 */
+
+:root {
+  --azul: #347CA5;
+  --rosado: #C15C86;
+  --texto: #2E3842;
+  --fondo-suave: #F4F7F9;
+  --borde: #DFE6EB;
+}
+
+/* Tipografía general */
+
+body {
+  font-family: Aptos, Arial, sans-serif;
+  color: var(--texto);
+  line-height: 1.65;
+}
+
+/* Título principal */
+
+.quarto-title .title {
+  font-weight: 750;
+  letter-spacing: -0.025em;
+  line-height: 1.2;
+}
+
+.quarto-title .subtitle {
+  color: #647580;
+  font-weight: 400;
+}
+
+/* Títulos de secciones */
+
+main.content h2 {
+  margin-top: 2.8rem;
+  margin-bottom: 1.3rem;
+  padding-bottom: 0.55rem;
+  border-bottom: 1px solid var(--borde);
+}
+
+main.content h3 {
+  margin-top: 2.2rem;
+  margin-bottom: 0.9rem;
+  color: var(--azul);
+  font-weight: 650;
+}
+
+/* Pregunta de investigación */
+
+.callout.callout-note {
+  border-left-color: var(--azul);
+  background-color: var(--fondo-suave);
+  border-radius: 7px;
+  margin: 1.7rem 0 2.3rem;
+}
+
+.callout.callout-note .callout-title {
+  color: var(--azul);
+}
+
+/* Visualizaciones */
+
+main.content img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+main.content p:has(> img) {
+  margin-top: 1.5rem;
+  margin-bottom: 1.7rem;
+}
+
+/* Separación entre capítulos visuales */
+
+main.content hr {
+  border: 0;
+  border-top: 1px solid var(--borde);
+  opacity: 1;
+  margin: 2.8rem 0;
+}
+
+/* Enlaces y navegación */
+
+main.content a {
+  color: var(--azul);
+}
+
+main.content a:hover {
+  color: var(--rosado);
+}
+
+#TOC a {
+  text-decoration: none;
+}
+
+#TOC a.active {
+  color: var(--azul);
+  font-weight: 600;
+}
+
+/* Adaptación para pantallas pequeñas */
+
+@media (max-width: 768px) {
+  main.content h2 {
+    margin-top: 2rem;
+  }
+
+  main.content h3 {
+    margin-top: 1.7rem;
+  }
+
+  body {
+    line-height: 1.55;
+  }
+}
+
