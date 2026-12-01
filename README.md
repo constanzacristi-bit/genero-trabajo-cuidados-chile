@@ -37,12 +37,13 @@ Este proyecto desarrolla un análisis descriptivo de las brechas de género en l
 
 Para dimensionar las asimetrías territoriales y de género, las estimaciones se estructuran en dos universos de análisis:
 
-* **Participación laboral:** Se evalúa sobre la población en edad de trabajar (15 años o más), desagregando los resultados por sexo y zona de residencia (urbana y rural).
-* **Trabajo doméstico y de cuidados:** Se focaliza en la población económicamente inactiva (15 años o más), examinando los motivos declarados para no buscar empleo.
+* **Participación laboral:** Se evalúa sobre la población en edad de trabajar (15 años o más),considerando a las personas ocupadas y desocupadas como parte de la fuerza de trabajo. Los resultados se desagregan por sexo y zona de residencia (urbana y rural).
 
-**Estrategia de estimación:** Todas las métricas incorporan el diseño muestral complejo de la encuesta mediante factores de expansión, estratos y unidades primarias de muestreo (UPM). Los resultados se reportan como proporciones poblacionales, brechas en puntos porcentuales (pp) e intervalos de confianza al 95 %.
+* **Trabajo doméstico y de cuidados:** Se focaliza en la población económicamente inactiva (15 años o más), examinando los motivos declarados para no buscar empleo relacionados con las responsabilidades de cuidado y los quehaceres del hogar..
 
-*Alcance metodológico:* Este estudio tiene un carácter estrictamente exploratorio y descriptivo; en consecuencia, las diferencias observadas reflejan asociaciones poblacionales y no deben interpretarse como relaciones causales.
+**Estrategia de estimación:** Las estimaciones incorporan el diseño muestral complejo de CASEN 2024, mediante factores de expansión, estratos y unidades primarias de muestreo (UPM). Los resultados se reportan como porcentajes, brechas en puntos porcentuales (pp) e intervalos de confianza del 95%.
+
+*Alcance metodológico:* Este estudio tiene un carácter estrictamente exploratorio y descriptivo; en consecuencia, las diferencias observadas entre grupos no deben interpretarse como efectos causales.
 
 ## Diccionario de datos
 
@@ -71,15 +72,22 @@ El repositorio está organizado para facilitar el desarrollo y la reproducibilid
 trabajo_final_vd/
 ├── datos/
 │   ├── 01_datos_crudos/
-│   └── 02_datos_consolidados/
+│   ├── 02_datos_consolidados/
+│   │   ├── participacion_nacional.csv
+│   │   ├── participacion_zona.csv
+│   │   ├── cuidados_zona.csv
+│   │   ├── tipos_cuidado.csv
+│   │   └── brechas_cuidado.csv
+│   └── diccionario_variables.csv
 ├── scripts/
 │   ├── 01_preparacion.R
 │   ├── 02_indicadores.R
 │   ├── 03_visualizaciones.R
-│   └── 04_validacion.R
+│   ├── 04_validacion_proyecto.R
+│   └── 05_diccionario.R
 ├── resultados/
 │   ├── 01_graficos/
-│   └── 02_tablas/
+│   └── validacion_calidad.csv
 ├── informe_final/
 ├── docs/
 ├── README.md
@@ -87,19 +95,23 @@ trabajo_final_vd/
 └── trabajo_final_vd.Rproj
 ```
 
-datos/01_datos_crudos/: destinada a las bases originales. Los microdatos de CASEN no se publican en el repositorio.
+datos/01_datos_crudos/: contiene los microdatos originales de CASEN 2024, que no se publican en el repositorio.
 
-datos/02_datos_consolidados/: contiene los cinco archivos CSV con indicadores y diferencias estimadas.
+datos/02_datos_consolidados/: contiene los cinco archivos CSV de indicadores y brechas estimadas.
 
-scripts/: contiene los códigos R de preparación de datos, estimación de indicadores y generación de visualizaciones.
+datos/diccionario_variables.csv: documenta las variables originales, derivadas y los indicadores utilizados.
 
-resultados/01_graficos/: contiene los cuatro gráficos elaborados con ggplot2.
+scripts/: contiene los códigos R para preparar los datos, estimar indicadores, generar visualizaciones, validar resultados y construir el diccionario.
 
-resultados/02_tablas/: carpeta destinada a tablas de resultados.
+resultados/01_graficos/: contiene las cuatro visualizaciones elaboradas con ggplot2.
 
-informe_final/: carpeta destinada al informe del proyecto.
+resultados/validacion_calidad.csv: contiene los resultados de los controles automatizados de calidad.
 
-README.md: presenta las preguntas, los resultados, la metodología y la estructura del proyecto.
+informe_final/: contiene los archivos del informe del proyecto.
+
+docs/: contiene archivos asociados a la publicación del informe.
+
+README.md: presenta las preguntas de investigación, los resultados, la metodología y la documentación del proyecto.
 
 ## Reproducibilidad
 El análisis se desarrolla en R utilizando datos de la Encuesta CASEN 2024. Para reproducir el análisis, se requiere descargar la base original de CASEN 2024 y guardarla como datos/01_datos_crudos/casen_2024.rdata.
