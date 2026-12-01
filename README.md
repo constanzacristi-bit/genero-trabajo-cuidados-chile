@@ -21,9 +21,9 @@ Este proyecto realiza una exploración inicial de los datos de la Encuesta de Ca
 
 El análisis de la encuesta CASEN 2024 evidencia importantes diferencias de género y territorio en la participación laboral y en los motivos declarados para no buscar empleo:
 
-Brecha de participación laboral: A nivel nacional alcanza los 19,7 puntos porcentuales, ampliándose a 28,3 puntos porcentuales en zonas rurales.
+**Brecha de participación laboral:** A nivel nacional alcanza los 19,7 puntos porcentuales, ampliándose a 28,3 puntos porcentuales en zonas rurales.
 
-Quehaceres del hogar: Entre las mujeres fuera de la fuerza de trabajo, este motivo presenta la mayor diferencia rural-urbana de los analizados, con una proporción 8,66 puntos porcentuales superior en zonas rurales.
+**Quehaceres del hogar:** Entre las mujeres fuera de la fuerza de trabajo, este motivo presenta la mayor diferencia rural-urbana de los analizados, con una proporción 8,66 puntos porcentuales superior en zonas rurales.
 
 *[Explora las visualizaciones en el informe final de Quarto](https://constanzacristi-bit.github.io/genero-trabajo-cuidados-chile/).*
 
