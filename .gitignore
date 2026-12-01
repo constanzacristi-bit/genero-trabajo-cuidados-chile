@@ -8,3 +8,8 @@
 
 # Conservar la carpeta en GitHub
 !/datos/01_datos_crudos/.gitkeep
+
+
+# Archivos temporales de Quarto
+.quarto/
+**/.quarto/
