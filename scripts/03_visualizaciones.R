@@ -4,6 +4,7 @@
 # 1. Cargar paquetes
 library(ggplot2)
 library(dplyr)
+library(tidyr)
 
 # 2. Cargar indicadores consolidados
 participacion_nacional <- read.csv(

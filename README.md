@@ -63,6 +63,7 @@ Los controles ejecutados cumplieron las reglas de consistencia definidas. Estas 
 
 El repositorio está organizado según las etapas de preparación, análisis, validación y visualización de datos:
 
+
 ```text
 trabajo_final_vd/
 ├── datos/
@@ -81,10 +82,11 @@ trabajo_final_vd/
 │   ├── 04_validacion_proyecto.R
 │   └── 05_diccionario.R
 ├── resultados/
-│   ├── 01_graficos/
-│   └── validacion_calidad.csv
-├── informe_final/
-├── docs/
+│   ├── 01_graficos/                    # Cuatro visualizaciones PNG
+│   ├── validacion_calidad.csv          # Resultados de 28 controles
+│   └── informacion_sesion.txt          # Versiones de R y paquetes cargados
+├── informe_final/                      # Archivos fuente del informe Quarto
+├── docs/                               # Archivos publicados en GitHub Pages
 ├── README.md
 ├── .gitignore
 └── trabajo_final_vd.Rproj
@@ -96,8 +98,9 @@ trabajo_final_vd/
 - **`scripts/`:** contiene el código R de preparación, estimación, visualización, validación y documentación.
 - **`resultados/01_graficos/`:** contiene las cuatro visualizaciones elaboradas con `ggplot2`.
 - **`resultados/validacion_calidad.csv`:** registra los controles automatizados de calidad.
+- **`resultados/informacion_sesion.txt`:** registra la versión de R, el sistema operativo y los paquetes cargados durante la prueba de reproducibilidad.
 - **`informe_final/`:** contiene los archivos del informe del proyecto.
-- **`docs/`:** contiene archivos asociados a la publicación del informe.
+- **`docs/`:** contiene los archivos publicados en GitHub Pages.
 - **`README.md`:** presenta el proyecto, su metodología, resultados y documentación.
 
 ## Reproducibilidad
@@ -114,12 +117,16 @@ El análisis se desarrolla en R y RStudio a partir de los microdatos de CASEN 20
 ```r
 source("scripts/01_preparacion.R")
 source("scripts/02_indicadores.R")
+source("scripts/03_visualizaciones.R")
 source("scripts/04_validacion_proyecto.R")
 source("scripts/05_diccionario.R")
-source("scripts/03_visualizaciones.R")
 ```
 
-Los indicadores consolidados se almacenan en `datos/02_datos_consolidados/`; los gráficos y el registro de validación se encuentran en `resultados/`.
+Los indicadores consolidados se almacenan en `datos/02_datos_consolidados/`; los cuatro gráficos se guardan en `resultados/01_graficos/`, el registro de validación en `resultados/validacion_calidad.csv` y el diccionario de datos en `datos/diccionario_variables.csv`.
+
+**Entorno de ejecución:** El análisis fue reproducido desde una sesión limpia de RStudio. Las versiones de R y de los paquetes cargados durante la ejecución están documentadas en [`resultados/informacion_sesion.txt`](resultados/informacion_sesion.txt).
+
+**Validación de reproducibilidad:** Se regeneraron cinco archivos CSV de indicadores, cuatro visualizaciones PNG y un diccionario de 47 registros. Los 28 controles automatizados de calidad finalizaron con resultado `OK`.
 
 
 ## Fuentes de datos
