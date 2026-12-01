@@ -130,8 +130,10 @@ source("scripts/02_indicadores.R")
 source("scripts/04_validacion_proyecto.R")
 source("scripts/05_diccionario.R")
 source("scripts/03_visualizaciones.R")
+```
 
-Los resultados se almacenan en las carpetas datos/02_datos_consolidados/ y resultados/.
+Los resultados se almacenan en las carpetas
+`datos/02_datos_consolidados/` y `resultados/`.
 
 ## Fuentes de Datos
 La investigación va a utilizar la Encuesta de Caracterización Socioeconómica Nacional (CASEN 2024) como fuente de información, ya que permite analizar las brechas de género en la participación laboral y las tareas de cuidado desde una perspectiva territorial.
