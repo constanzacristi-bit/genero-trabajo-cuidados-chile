@@ -114,16 +114,24 @@ docs/: contiene archivos asociados a la publicación del informe.
 README.md: presenta las preguntas de investigación, los resultados, la metodología y la documentación del proyecto.
 
 ## Reproducibilidad
-El análisis se desarrolla en R utilizando datos de la Encuesta CASEN 2024. Para reproducir el análisis, se requiere descargar la base original de CASEN 2024 y guardarla como datos/01_datos_crudos/casen_2024.rdata.
 
-Los códigos se encuentran organizados en la carpeta scripts/. Se ejecutan en el siguiente orden:
+El análisis se desarrolla en R y RStudio a partir de los microdatos de la Encuesta CASEN 2024. El repositorio reúne el código necesario para preparar los datos, estimar los indicadores, aplicar controles de validación, generar el diccionario de variables y construir las visualizaciones.
+
+Requisitos previos y datos de entrada:
+* **Microdatos originales:** Para reproducir el análisis, se requiere descargar la base original de CASEN 2024 y guardarla en la carpeta datos/01_datos_crudos/ con el nombre casen_2024.rdata. Los microdatos originales no se incluyen en el repositorio.
+* **Dependencias:** El procesamiento se apoya principalmente en `dplyr`, `haven`, `srvyr`, `survey`, `tidyr` y `ggplot2`, los cuales deben estar instalados previamente.
+
+Ejecución de sripts: 
+Los scripts deben ejecutarse desde la raíz del proyecto en el siguiente orden:
+
+```r
 source("scripts/01_preparacion.R")
 source("scripts/02_indicadores.R")
 source("scripts/04_validacion_proyecto.R")
 source("scripts/05_diccionario.R")
 source("scripts/03_visualizaciones.R")
 
-Para realizar el análisis se utilizan paquetes dplyr, haven, srvyr, survey, tidyr y ggplot2. El detalle está especificado en los scripts.  Al ejectuar se reconstruyen los indicadores y se generan 4 visualizaciones a partir de los datos originales. 
+Los resultados se almacenan en las carpetas datos/02_datos_consolidados/ y resultados/.
 
 ## Fuentes de Datos
 La investigación va a utilizar la Encuesta de Caracterización Socioeconómica Nacional (CASEN 2024) como fuente de información, ya que permite analizar las brechas de género en la participación laboral y las tareas de cuidado desde una perspectiva territorial.
