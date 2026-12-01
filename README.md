@@ -17,31 +17,16 @@ Este proyecto realiza una exploración inicial de los datos de la Encuesta de Ca
 
 ## Resultados y visualizaciones
 
-### 1. La brecha nacional en la participación laboral
+### Principales hallazgos
 
-En Chile, la participación laboral masculina alcanza el 73,1 %, mientras que la femenina llega al 53,5 %, lo que representa una brecha de aproximadamente 19,7 puntos porcentuales, calculada a partir de las estimaciones sin redondear.
+El análisis de la encuesta CASEN 2024 evidencia importantes diferencias de género y territorio en la participación laboral y en los motivos declarados para no buscar empleo:
 
-Este resultado constituye un punto de partida para el análisis. Aunque la brecha nacional es amplia, su magnitud no necesariamente es homogénea entre territorios.
+Brecha de participación laboral: A nivel nacional alcanza los 19,7 puntos porcentuales, ampliándose a 28,3 puntos porcentuales en zonas rurales.
 
-### 2. La brecha de género es mayor en las zonas rurales
+Quehaceres del hogar: Entre las mujeres fuera de la fuerza de trabajo, este motivo presenta la mayor diferencia rural-urbana de los analizados, con una proporción 8,66 puntos porcentuales superior en zonas rurales.
 
-Al incorporar la dimensión territorial, se observa una brecha de 28,3 puntos porcentuales en la participación laboral de las zonas rurales, frente a 18,7 puntos porcentuales en las zonas urbanas.
+*[Explora las visualizaciones en el informe final de Quarto](https://constanzacristi-bit.github.io/genero-trabajo-cuidados-chile/).*
 
-Estos resultados muestran que los promedios nacionales ocultan diferencias entre territorios. La tasa de participación laboral de las mujeres rurales alcanza el 38,7 %, por debajo del 55,3 % observado entre las mujeres urbanas.
-
-### 3. Cuidados y quehaceres domésticos entre las razones para no buscar empleo
-
-Al examinar los motivos declarados para no buscar empleo, también surgen diferencias importantes. Entre las mujeres económicamente inactivas de 15 años o más, el 40,6 % de las residentes en zonas rurales declara como motivo principal una responsabilidad de cuidado o los quehaceres domésticos, frente al 32,4 % de las mujeres urbanas. Entre los hombres inactivos, estas proporciones son del 5,0 % en zonas rurales y del 3,5 % en zonas urbanas.
-
-Por lo tanto, se observan diferencias relevantes por sexo y territorio en las razones declaradas para no buscar empleo.
-
-### 4. ¿Qué responsabilidades presentan las mayores diferencias territoriales?
-
-Entre las mujeres inactivas, las diferencias entre zonas rurales y urbanas varían según el motivo declarado. La mayor divergencia corresponde a los quehaceres del hogar, cuya proporción es 8,66 puntos porcentuales más alta en las zonas rurales. En el cuidado de niños y niñas, la diferencia rural-urbana es de −1,82 puntos porcentuales, lo que indica una mayor proporción en las zonas urbanas.
-
-En el cuidado de personas mayores, la diferencia es de +0,95 puntos porcentuales a favor de las zonas rurales. En el cuidado de otros familiares, se observa una diferencia de +0,37 puntos porcentuales, que no resulta estadísticamente significativa según el intervalo de confianza calculado, que incluye el cero.
-
-En conjunto, los resultados indican que la principal diferencia territorial entre los motivos examinados corresponde a los quehaceres del hogar.
 
 ## Metodología
 
