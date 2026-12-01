@@ -121,21 +121,31 @@ source("scripts/03_visualizaciones.R")
 
 Los indicadores consolidados se almacenan en `datos/02_datos_consolidados/`; los gráficos y el registro de validación se encuentran en `resultados/`.
 
+
 ## Fuentes de datos
 
-La fuente principal es la **Encuesta de Caracterización Socioeconómica Nacional (CASEN) 2024**, elaborada por el Ministerio de Desarrollo Social y Familia de Chile. Los microdatos utilizados se descargaron desde el Banco Integrado de Datos (BIDAT).
+La fuente principal de este proyecto es la **Encuesta de Caracterización Socioeconómica Nacional (CASEN) 2024**, elaborada por el Ministerio de Desarrollo Social y Familia de Chile. Los microdatos fueron obtenidos desde el Banco Integrado de Datos (BIDAT).
 
 ### Ficha de la fuente
 
-- **Institución:** Ministerio de Desarrollo Social y Familia de Chile.
+- **Institución responsable:** Ministerio de Desarrollo Social y Familia de Chile.
 - **Base de datos:** CASEN 2024.
-- **Portal de descarga:** Banco Integrado de Datos (BIDAT).
+- **Recurso utilizado:** [Base de datos Casen 2024 R](https://bidat.gob.cl/details/ficha/dato/base-de-datos-casen-2024-r).
 - **Formato utilizado:** RDATA (`.rdata`).
-- **Enlace de origen:** [Base de datos CASEN 2024 – BIDAT](https://bidat.gob.cl/details/ficha/dataset/base-de-datos-casen-2024).
+- **Portal de descarga:** Banco Integrado de Datos (BIDAT).
+- **Ficha general de origen:** [Base de datos CASEN 2024 – BIDAT](https://bidat.gob.cl/details/ficha/dataset/base-de-datos-casen-2024).
+- **Nombre local del archivo:** `casen_2024.rdata`.
+- **Ubicación en el proyecto:** `datos/01_datos_crudos/casen_2024.rdata`.
 
-**Variables seleccionadas:** sexo, edad, condición de actividad económica, zona de residencia, motivos declarados para no buscar empleo, factores de expansión y variables del diseño muestral.
+### Variables seleccionadas
 
-**Nota de acceso:** Debido al tamaño del archivo, los microdatos originales no se alojan en este repositorio. Para reproducir el análisis, deben descargarse desde la fuente oficial indicada y guardarse como `datos/01_datos_crudos/casen_2024.rdata`.
+El análisis utiliza variables relacionadas con el sexo, la edad, la condición de actividad económica, la zona de residencia (urbana o rural) y los motivos declarados para no buscar empleo. Además, incorpora los factores de expansión, estratos y unidades primarias de muestreo correspondientes al diseño muestral de CASEN 2024.
+
+### Reproducibilidad y acceso a los datos
+
+Para reproducir el análisis, es necesario descargar el recurso **Base de datos Casen 2024 R** desde BIDAT y guardar el archivo en la carpeta `datos/01_datos_crudos/` con el nombre `casen_2024.rdata`, de acuerdo con la ruta utilizada en `scripts/01_preparacion.R`.
+
+Debido al tamaño del archivo, los microdatos originales no se incluyen en este repositorio. El procesamiento, las variables derivadas y las estimaciones se encuentran documentados en los scripts y el diccionario de datos del proyecto.
 
 ## Contexto y agradecimientos
 
@@ -160,13 +170,7 @@ Dado que este proyecto forma parte de mi proceso de aprendizaje de R, RStudio y 
 
 **Uso de inteligencia artificial:** Durante el desarrollo del proyecto se utilizó ChatGPT (OpenAI) como apoyo para aprender R, elaborar y depurar código, resolver errores de programación y comprender procedimientos de análisis y visualización. El código y los resultados fueron revisados y ejecutados en RStudio.
 
+
 ## Licencia y reutilización
 
-Los materiales originales de este repositorio se comparten para facilitar el aprendizaje, la investigación y la sensibilización sobre las brechas de género en Chile, bajo las siguientes licencias:
-
-- **Textos, gráficos y visualizaciones originales:** [Creative Commons Atribución–NoComercial 4.0 Internacional (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/deed.es).
-- **Código y scripts en R:** [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/).
-
-**Atribución:** Al reutilizar los materiales, se solicita citar como fuente el [repositorio original del proyecto](https://github.com/constanzacristi-bit/genero-trabajo-cuidados-chile), conservar los avisos de licencia correspondientes e indicar las modificaciones realizadas cuando corresponda.
-
-*Materiales de terceros:* Los microdatos originales de CASEN 2024 y otros recursos externos no están cubiertos por estas licencias y mantienen sus propias condiciones de uso.
+Los textos y visualizaciones originales se comparten bajo licencia [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/), y los scripts en R bajo [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). Se permite su reutilización no comercial conforme a estas licencias, reconociendo como fuente el [repositorio original](https://github.com/constanzacristi-bit/genero-trabajo-cuidados-chile). Los microdatos de CASEN 2024 conservan sus propias condiciones de uso.
