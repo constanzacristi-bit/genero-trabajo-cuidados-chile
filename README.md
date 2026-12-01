@@ -1,77 +1,87 @@
-# Brechas de género en la participación laboral y las responsabilidades de cuidado: diferencias entre zonas urbanas y rurales de Chile.
-Las brechas de género en la participación laboral constituyen un desafío crucial para la equidad económica en Chile. Si bien la evidencia nacional muestra que la distribución desigual del trabajo no remunerado y de cuidados restringe la inserción laboral de las mujeres, los promedios nacionales pueden ocultar diferencias importantes entre zonas urbanas y rurales del país.  ¿Qué ocurre cuándo comparamos estas diferencias territoriales?  ¿Se mantienen las mismas brechas? 
+# Brechas de género en la participación laboral y las responsabilidades de cuidado: diferencias entre zonas urbanas y rurales de Chile
 
-Este proyecto es una exploración inicial de los datos de la Encuesta de Caracterización Socioeconómica Nacional (CASEN) 2024, con el propósito de profundizar en cómo estas brechas se manifiestan en distintos contextos territoriales y examinar la importancia de las responsabilidades de cuidado y los quehaceres domésticos entre las razones declaradas para no buscar empleo. 
+Las brechas de género en la participación laboral constituyen un desafío crucial para la equidad económica en Chile. Si bien la evidencia nacional muestra que la distribución desigual del trabajo no remunerado y de cuidados restringe la inserción laboral de las mujeres, los promedios nacionales pueden ocultar diferencias importantes entre zonas urbanas y rurales del país. ¿Qué ocurre cuando comparamos estas realidades territoriales? ¿Se mantienen las mismas brechas?
+
+Este proyecto realiza una exploración inicial de los datos de la Encuesta de Caracterización Socioeconómica Nacional (CASEN) 2024 para examinar cómo se manifiestan estas brechas en distintos contextos territoriales y qué importancia tienen las responsabilidades de cuidado y los quehaceres domésticos entre las razones declaradas para no buscar empleo.
+
 ## Pregunta principal
+
 ¿Cómo varía la brecha de género en la participación laboral entre zonas urbanas y rurales de Chile, y qué importancia tienen las responsabilidades de cuidado entre las razones declaradas para no buscar empleo?
+
 ## Preguntas exploratorias
-1.	¿Qué revelan los promedios nacionales sobre las brechas de género en la participación laboral?
-2.	¿Cómo varían estas brechas entre zonas urbanas y rurales?
-3.	¿Existen diferencias de género y territoriales en las razones declaradas para no buscar empleo?
-4.	¿Qué importancia tienen las responsabilidades de cuidado y los quehaceres domésticos entre estas razones?
+
+1. ¿Qué revelan los promedios nacionales sobre las brechas de género en la participación laboral?
+2. ¿Cómo varían estas brechas entre zonas urbanas y rurales?
+3. ¿Existen diferencias de género y territoriales en las razones declaradas para no buscar empleo?
+4. ¿Qué importancia tienen las responsabilidades de cuidado y los quehaceres domésticos entre estas razones?
+
 ## Resultados y visualizaciones
 
-1. La brecha nacional en la participación laboral
-En Chile, la participación laboral masculina alcanza el 73,1%, mientras que la femenina llega al 53,5%, lo que representa una diferencia de 19,6 puntos porcentuales.
+### 1. La brecha nacional en la participación laboral
 
-A partir de este resultado, se establece una base para el análisis. Aunque la brecha nacional es amplia, su magnitud no necesariamente es homogénea entre territorios.
+En Chile, la participación laboral masculina alcanza el 73,1 %, mientras que la femenina llega al 53,5 %, lo que representa una brecha de aproximadamente 19,7 puntos porcentuales, calculada a partir de las estimaciones sin redondear.
 
-2. La brecha de género es mayor en las zonas rurales
-Al incorporar en el análisis la dimensión territorial, se puede observar una brecha de 28,3 puntos porcentuales en la participación laboral en zonas rurales, en comparación con un 18,7 en zonas urbanas.
+Este resultado constituye un punto de partida para el análisis. Aunque la brecha nacional es amplia, su magnitud no necesariamente es homogénea entre territorios.
 
-Estos resultados muestran que los promedios nacionales ocultan diferencias de participación laboral entre territorios rurales y urbanos.  Las mujeres que viven en territorios rurales tienen una tasa de participación laboral del 38,7%, lo que es inferior al 55,3% que se puede observar en mujeres que viven en territorios urbanos.
+### 2. La brecha de género es mayor en las zonas rurales
 
-3. Cuidados y quehaceres domésticos entre las razones para no buscar empleo
-Al examinar los motivos declarados para no buscar empleo, también surgen diferencias importantes.  Entre las mujeres inactivas de 15 años o más, el 40,6% en zonas rurales atribuye a las responsabilidades de cuidado o quehaceres domésticos la razón principal para estar fuera del mercado laboral, en comparación con el 32,4% de mujeres que viven en zonas urbanas.  Entre los hombres inactivos, en cambio, estas cifras caen al 5,0% en zonas rurales y al 3,5% en zonas urbanas.
+Al incorporar la dimensión territorial, se observa una brecha de 28,3 puntos porcentuales en la participación laboral de las zonas rurales, frente a 18,7 puntos porcentuales en las zonas urbanas.
 
-Por lo tanto, se observan diferencias relevantes por sexo y por territorio en las razones declaradas para no buscar empleo. 
+Estos resultados muestran que los promedios nacionales ocultan diferencias entre territorios. La tasa de participación laboral de las mujeres rurales alcanza el 38,7 %, por debajo del 55,3 % observado entre las mujeres urbanas.
 
-4. ¿Qué responsabilidades presentan las mayores diferencias territoriales?
-Al examinar los motivos indicados por las mujeres inactivas, se aprecia que la brecha entre zonas rurales y urbanas no es homogénea. La mayor divergencia se registra en las tareas del hogar, cuya importancia relativa es 8,66 puntos porcentuales más alta entre las mujeres rurales inactivas.  En el cuidado de niños y niñas, la brecha es de −1,82 puntos porcentuales, evidenciando una mayor prevalencia en las zonas urbanas.  Respecto al cuidado de personas adultas mayores, las diferencias vuelven a inclinarse hacia las zonas rurales, con +0,95 puntos porcentuales.  Al estudiar el cuidado de otros familiares, se observa una diferencia de +0,37 puntos porcentuales, que no resulta estadísticamente significativa, ya que su intervalo de confianza incluye el cero.
+### 3. Cuidados y quehaceres domésticos entre las razones para no buscar empleo
 
-Estos resultados permiten acotar la evidencia previa, la principal diferencia territorial entre las razones examinadas corresponde a los quehaceres del hogar.
+Al examinar los motivos declarados para no buscar empleo, también surgen diferencias importantes. Entre las mujeres económicamente inactivas de 15 años o más, el 40,6 % de las residentes en zonas rurales declara como motivo principal una responsabilidad de cuidado o los quehaceres domésticos, frente al 32,4 % de las mujeres urbanas. Entre los hombres inactivos, estas proporciones son del 5,0 % en zonas rurales y del 3,5 % en zonas urbanas.
+
+Por lo tanto, se observan diferencias relevantes por sexo y territorio en las razones declaradas para no buscar empleo.
+
+### 4. ¿Qué responsabilidades presentan las mayores diferencias territoriales?
+
+Entre las mujeres inactivas, las diferencias entre zonas rurales y urbanas varían según el motivo declarado. La mayor divergencia corresponde a los quehaceres del hogar, cuya proporción es 8,66 puntos porcentuales más alta en las zonas rurales. En el cuidado de niños y niñas, la diferencia rural-urbana es de −1,82 puntos porcentuales, lo que indica una mayor proporción en las zonas urbanas.
+
+En el cuidado de personas mayores, la diferencia es de +0,95 puntos porcentuales a favor de las zonas rurales. En el cuidado de otros familiares, se observa una diferencia de +0,37 puntos porcentuales, que no resulta estadísticamente significativa según el intervalo de confianza calculado, que incluye el cero.
+
+En conjunto, los resultados indican que la principal diferencia territorial entre los motivos examinados corresponde a los quehaceres del hogar.
 
 ## Metodología
 
-Este proyecto desarrolla un análisis descriptivo de las brechas de género en la participación laboral y la distribución de las responsabilidades de cuidado en Chile, a partir de los microdatos de la Encuesta de Caracterización Socioeconómica Nacional (CASEN) 2024.
+Este proyecto desarrolla un análisis descriptivo de las brechas de género en la participación laboral y de los motivos asociados a las responsabilidades de cuidado en Chile, a partir de los microdatos de CASEN 2024.
 
-Para dimensionar las asimetrías territoriales y de género, las estimaciones se estructuran en dos universos de análisis:
+Las estimaciones se estructuran en dos universos de análisis:
 
-* **Participación laboral:** Se evalúa sobre la población en edad de trabajar (15 años o más),considerando a las personas ocupadas y desocupadas como parte de la fuerza de trabajo. Los resultados se desagregan por sexo y zona de residencia (urbana y rural).
+- **Participación laboral:** se evalúa en la población de 15 años o más. Las personas ocupadas y desocupadas integran la fuerza de trabajo, y los resultados se desagregan por sexo y zona de residencia (urbana o rural).
+- **Trabajo doméstico y de cuidados:** se estudian los motivos declarados para no buscar empleo entre las personas económicamente inactivas de 15 años o más, con especial atención a las responsabilidades de cuidado y los quehaceres del hogar.
 
-* **Trabajo doméstico y de cuidados:** Se focaliza en la población económicamente inactiva (15 años o más), examinando los motivos declarados para no buscar empleo relacionados con las responsabilidades de cuidado y los quehaceres del hogar..
+**Estrategia de estimación:** Las estimaciones incorporan el diseño muestral complejo de CASEN 2024 mediante factores de expansión, estratos y unidades primarias de muestreo (UPM). Los resultados se presentan como porcentajes, brechas en puntos porcentuales (pp) e intervalos de confianza del 95 %.
 
-**Estrategia de estimación:** Las estimaciones incorporan el diseño muestral complejo de CASEN 2024, mediante factores de expansión, estratos y unidades primarias de muestreo (UPM). Los resultados se reportan como porcentajes, brechas en puntos porcentuales (pp) e intervalos de confianza del 95%.
-
-*Alcance metodológico:* Este estudio tiene un carácter estrictamente exploratorio y descriptivo; en consecuencia, las diferencias observadas entre grupos no deben interpretarse como efectos causales.
+**Alcance metodológico:** El estudio es exploratorio y descriptivo. Las diferencias observadas entre grupos no deben interpretarse como efectos causales. Tampoco se mide directamente el tiempo dedicado al cuidado o al trabajo doméstico.
 
 ## Diccionario de datos
 
-Para garantizar la trazabilidad del análisis, este repositorio incluye un diccionario que documenta las variables originales de CASEN 2024, las variables derivadas y los indicadores gráficos. Cada entrada detalla su definición, origen, formato, unidad de medida, universo de análisis, rango de valores esperados y tratamiento de datos perdidos.
+Para facilitar la trazabilidad del análisis, el repositorio incluye un diccionario que documenta las variables originales de CASEN 2024, las variables derivadas y los indicadores consolidados. Cada entrada especifica su descripción, origen, tipo, unidad de medida, universo de análisis, valores esperados y tratamiento de valores faltantes.
 
 **[Consultar diccionario de datos](datos/diccionario_variables.csv)**
 
-**Nota de reproducibilidad:** Este archivo se construye de forma automatizada ejecutando
-scripts/05_diccionario.R.
+**Nota de reproducibilidad:** El archivo se genera ejecutando `scripts/05_diccionario.R`.
 
 ## Validación y calidad de los datos
 
-Para asegurar la integridad y consistencia interna de los datos procesados, se implementaron controles automatizados de validación estructural, de contenido, de dominio y de tratamiento de valores faltantes sobre las variables e indicadores del proyecto. 
+Se implementaron controles automatizados de validación estructural, de contenido, de dominio y de valores faltantes sobre las variables e indicadores del proyecto.
 
-Todas las pruebas ejecutadas superaron satisfactoriamente los umbrales y reglas definidas. *Alcance metodológico:* Las pruebas ejecutadas superaron satisfactoriamente las reglas de consistencia definidas para las variables e indicadores del análisis. Alcance metodológico: Si bien estas verificaciones permiten detectar anomalías en la calidad de los datos, no sustituyen una auditoría independiente de las estimaciones estadísticas.
+Los controles ejecutados cumplieron las reglas de consistencia definidas. Estas verificaciones permiten detectar posibles problemas de calidad de los datos, pero no sustituyen una revisión independiente de las estimaciones estadísticas.
 
 **[Consultar resultados de validación](resultados/validacion_calidad.csv)**
 
-**Nota de reproducibilidad:** El flujo completo de pruebas y aserciones se encuentra implementado y documentado en
-scripts/04_validacion_proyecto.R.
+**Nota de reproducibilidad:** El procedimiento se encuentra en `scripts/04_validacion_proyecto.R`.
 
-## Organización del Repositorio 
-El repositorio está organizado para facilitar el desarrollo y la reproducibilidad del análisis, siguiendo las distintas etapas del procesamiento y visualización de datos.
+## Organización del repositorio
+
+El repositorio está organizado según las etapas de preparación, análisis, validación y visualización de datos:
 
 ```text
 trabajo_final_vd/
 ├── datos/
-│   ├── 01_datos_crudos/
+│   ├── 01_datos_crudos/                # Carpeta local; microdatos no publicados
 │   ├── 02_datos_consolidados/
 │   │   ├── participacion_nacional.csv
 │   │   ├── participacion_zona.csv
@@ -95,34 +105,26 @@ trabajo_final_vd/
 └── trabajo_final_vd.Rproj
 ```
 
-datos/01_datos_crudos/: contiene los microdatos originales de CASEN 2024, que no se publican en el repositorio.
-
-datos/02_datos_consolidados/: contiene los cinco archivos CSV de indicadores y brechas estimadas.
-
-datos/diccionario_variables.csv: documenta las variables originales, derivadas y los indicadores utilizados.
-
-scripts/: contiene los códigos R para preparar los datos, estimar indicadores, generar visualizaciones, validar resultados y construir el diccionario.
-
-resultados/01_graficos/: contiene las cuatro visualizaciones elaboradas con ggplot2.
-
-resultados/validacion_calidad.csv: contiene los resultados de los controles automatizados de calidad.
-
-informe_final/: contiene los archivos del informe del proyecto.
-
-docs/: contiene archivos asociados a la publicación del informe.
-
-README.md: presenta las preguntas de investigación, los resultados, la metodología y la documentación del proyecto.
+- **`datos/01_datos_crudos/`:** contiene localmente los microdatos originales, excluidos de GitHub por su tamaño.
+- **`datos/02_datos_consolidados/`:** almacena cinco archivos CSV con indicadores y brechas estimadas.
+- **`datos/diccionario_variables.csv`:** documenta las variables e indicadores utilizados.
+- **`scripts/`:** contiene el código R de preparación, estimación, visualización, validación y documentación.
+- **`resultados/01_graficos/`:** contiene las cuatro visualizaciones elaboradas con `ggplot2`.
+- **`resultados/validacion_calidad.csv`:** registra los controles automatizados de calidad.
+- **`informe_final/`:** contiene los archivos del informe del proyecto.
+- **`docs/`:** contiene archivos asociados a la publicación del informe.
+- **`README.md`:** presenta el proyecto, su metodología, resultados y documentación.
 
 ## Reproducibilidad
 
-El análisis se desarrolla en R y RStudio a partir de los microdatos de la Encuesta CASEN 2024. El repositorio reúne el código necesario para preparar los datos, estimar los indicadores, aplicar controles de validación, generar el diccionario de variables y construir las visualizaciones.
+El análisis se desarrolla en R y RStudio a partir de los microdatos de CASEN 2024. El repositorio reúne el código de preparación de datos, estimación de indicadores, validación, generación del diccionario y elaboración de visualizaciones.
 
-Requisitos previos y datos de entrada:
-* **Microdatos originales:** Para reproducir el análisis, se requiere descargar la base original de CASEN 2024 y guardarla en la carpeta datos/01_datos_crudos/ con el nombre casen_2024.rdata. Los microdatos originales no se incluyen en el repositorio.
-* **Dependencias:** El procesamiento se apoya principalmente en `dplyr`, `haven`, `srvyr`, `survey`, `tidyr` y `ggplot2`, los cuales deben estar instalados previamente.
+**Requisitos previos y datos de entrada:**
 
-Ejecución de sripts: 
-Los scripts deben ejecutarse desde la raíz del proyecto en el siguiente orden:
+- **Microdatos originales:** descargar la base CASEN 2024 en formato RDATA y guardarla en `datos/01_datos_crudos/` con el nombre `casen_2024.rdata`. El archivo no se incluye en el repositorio debido a su tamaño.
+- **Dependencias:** instalar los paquetes requeridos por los scripts, entre ellos `dplyr`, `haven`, `srvyr`, `survey`, `tidyr` y `ggplot2`.
+
+**Ejecución de scripts:** Desde la raíz del proyecto, ejecutar los archivos en este orden:
 
 ```r
 source("scripts/01_preparacion.R")
@@ -132,21 +134,54 @@ source("scripts/05_diccionario.R")
 source("scripts/03_visualizaciones.R")
 ```
 
-Los resultados se almacenan en las carpetas
-`datos/02_datos_consolidados/` y `resultados/`.
+Los indicadores consolidados se almacenan en `datos/02_datos_consolidados/`; los gráficos y el registro de validación se encuentran en `resultados/`.
 
-## Fuentes de Datos
-La investigación va a utilizar la Encuesta de Caracterización Socioeconómica Nacional (CASEN 2024) como fuente de información, ya que permite analizar las brechas de género en la participación laboral y las tareas de cuidado desde una perspectiva territorial.
+## Fuentes de datos
 
-Encuesta CASEN 2024: elaborada por el Ministerio de Desarrollo Social y Familia de Chile. Esta encuesta proporciona información socioeconómica de los hogares y sus integrantes. Para este proyecto se utilizarán variables relacionadas con:
-Sexo de las personas.
-Participación en el mercado laboral.
-Realización de tareas de cuidado, según las variables disponibles.
-Comuna de residencia.
+La fuente principal es la **Encuesta de Caracterización Socioeconómica Nacional (CASEN) 2024**, elaborada por el Ministerio de Desarrollo Social y Familia de Chile. Los microdatos utilizados se descargaron desde el Banco Integrado de Datos (BIDAT).
 
-Se considerarán los factores de expansión y las limitaciones de representatividad de CASEN para realizar e interpretar las comparaciones territoriales. 
+### Ficha de la fuente
 
-La base de datos de CASEN 2024 se puede descargar en el siguiente enlace https://bidat.gob.cl/details/ficha/dataset/base-de-datos-casen-2024
+- **Institución:** Ministerio de Desarrollo Social y Familia de Chile.
+- **Base de datos:** CASEN 2024.
+- **Portal de descarga:** Banco Integrado de Datos (BIDAT).
+- **Formato utilizado:** RDATA (`.rdata`).
+- **Enlace de origen:** [Base de datos CASEN 2024 – BIDAT](https://bidat.gob.cl/details/ficha/dataset/base-de-datos-casen-2024).
 
-# Contexto y Agradecimientos
-Este proyecto se enmarca en el trabajo final del curso de Visualización de Datos Ambientales de la Facultad de Agronomía y Sistemas Naturales de la Pontificia Universidad Católica. Para su desarrollo, se agradece especialmente la inspiración de los repositorios y el sitio web de Bastián Olea (https://github.com/bastianolea), cuyos trabajos sobre análisis y visualización de datos en R para Chile, brechas de género y otras temáticas sociales han servido como un valioso referente metodológico y visual.
+**Variables seleccionadas:** sexo, edad, condición de actividad económica, zona de residencia, motivos declarados para no buscar empleo, factores de expansión y variables del diseño muestral.
+
+**Nota de acceso:** Debido al tamaño del archivo, los microdatos originales no se alojan en este repositorio. Para reproducir el análisis, deben descargarse desde la fuente oficial indicada y guardarse como `datos/01_datos_crudos/casen_2024.rdata`.
+
+## Contexto y agradecimientos
+
+### Créditos y agradecimientos
+
+Este proyecto constituye el trabajo final del curso **Visualización de Datos Ambientales**, impartido en la Facultad de Agronomía y Sistemas Naturales de la Pontificia Universidad Católica de Chile.
+
+Se agradece especialmente a **Sara ([perfil de GitHub](https://github.com/Saryace))**, profesora de la asignatura, por su orientación durante el desarrollo del proyecto, su dedicación pedagógica y su apoyo en el aprendizaje de herramientas de análisis reproducible y visualización de datos en R y GitHub.
+
+### Referencias e inspiración metodológica
+
+- **[Palmer Penguins](https://allisonhorst.github.io/palmerpenguins/) (Allison Horst y colaboradores):** recurso didáctico que contribuyó al aprendizaje práctico de R, RStudio y visualización de datos.
+- **[Bastián Olea](https://github.com/bastianolea):** sus repositorios y recursos de análisis y visualización de datos sociales en R constituyeron una referencia metodológica y visual para este proyecto.
+
+Estos recursos contribuyeron al aprendizaje de programación, validación y comunicación visual de datos.
+
+## Uso del repositorio y retroalimentación
+
+El código, las visualizaciones y la documentación se comparten como material de consulta y aprendizaje para quienes deseen desarrollar análisis similares, de acuerdo con las condiciones de reutilización indicadas más abajo.
+
+Dado que este proyecto forma parte de mi proceso de aprendizaje de R, RStudio y GitHub, los comentarios, preguntas y sugerencias de mejora son bienvenidos. Pueden compartirse mediante la sección [Issues del repositorio](https://github.com/constanzacristi-bit/genero-trabajo-cuidados-chile/issues).
+
+**Uso de inteligencia artificial:** Durante el desarrollo del proyecto se utilizó ChatGPT (OpenAI) como apoyo para aprender R, elaborar y depurar código, resolver errores de programación y comprender procedimientos de análisis y visualización. El código y los resultados fueron revisados y ejecutados en RStudio.
+
+## Licencia y reutilización
+
+Los materiales originales de este repositorio se comparten para facilitar el aprendizaje, la investigación y la sensibilización sobre las brechas de género en Chile, bajo las siguientes licencias:
+
+- **Textos, gráficos y visualizaciones originales:** [Creative Commons Atribución–NoComercial 4.0 Internacional (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/deed.es).
+- **Código y scripts en R:** [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/).
+
+**Atribución:** Al reutilizar los materiales, se solicita citar como fuente el [repositorio original del proyecto](https://github.com/constanzacristi-bit/genero-trabajo-cuidados-chile), conservar los avisos de licencia correspondientes e indicar las modificaciones realizadas cuando corresponda.
+
+*Materiales de terceros:* Los microdatos originales de CASEN 2024 y otros recursos externos no están cubiertos por estas licencias y mantienen sus propias condiciones de uso.
