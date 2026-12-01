@@ -35,23 +35,23 @@ Estos resultados permiten acotar la evidencia previa, la principal diferencia te
 
 ## Diccionario de datos
 
-El proyecto incorpora un diccionario que documenta las variables originales de CASEN 2024, las variables derivadas y los indicadores utilizados en las visualizaciones.
-
-El diccionario especifica la descripción, origen, tipo, unidad, valores esperados, universo y tratamiento de valores faltantes de cada variable.
+Para garantizar la trazabilidad del análisis, este repositorio incluye un diccionario que documenta las variables originales de CASEN 2024, las variables derivadas y los indicadores gráficos. Cada entrada detalla su definición, origen, formato, unidad de medida, universo de análisis, rango de valores esperados y tratamiento de datos perdidos.
 
 **[Consultar diccionario de datos](datos/diccionario_variables.csv)**
 
-El diccionario se genera mediante scripts/05_diccionario.R.
+**Nota de reproducibilidad:** Este archivo se construye de forma automatizada ejecutando
+scripts/05_diccionario.R.
 
 ## Validación y calidad de los datos
 
-Se implementaron procedimientos de validación estructural, de contenido, de dominio y de valores faltantes para comprobar la consistencia de las variables e indicadores del proyecto.
+Para asegurar la integridad y consistencia interna de los datos procesados, se implementaron controles automatizados de validación estructural, de contenido, de dominio y de tratamiento de valores faltantes sobre las variables e indicadores del proyecto. 
 
-Los controles ejecutados cumplieron las reglas definidas. Estos resultados verifican consistencia interna, pero no constituyen una comprobación independiente de todas las estimaciones estadísticas.
+Todas las pruebas ejecutadas superaron satisfactoriamente los umbrales y reglas definidas. *Alcance metodológico:* Estos controles garantizan la coherencia lógica y programación de las bases de datos, pero no sustituyen una auditoría externa de las estimaciones estadísticas finales.
 
 **[Consultar resultados de validación](resultados/validacion_calidad.csv)**
 
-El procedimiento está documentado en scripts/04_validacion_proyecto.R.
+**Nota de reproducibilidad:** El flujo completo de pruebas y aserciones se encuentra implementado y documentado en
+scripts/04_validacion_proyecto.R.
 
 ## Organización del Repositorio 
 El repositorio está organizado para facilitar el desarrollo y la reproducibilidad del análisis, siguiendo las distintas etapas del procesamiento y visualización de datos.
