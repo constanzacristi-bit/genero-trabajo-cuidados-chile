@@ -156,7 +156,7 @@ La base empírica de este proyecto corresponde a los microdatos de la **Encuesta
 
 Este proyecto constituye el trabajo final del curso **Visualización de Datos Ambientales**, impartido en la Facultad de Agronomía y Sistemas Naturales de la Pontificia Universidad Católica de Chile.
 
-Se extiende un especial agradecimiento a **Sara** ([Perfil en GitHub](https://github.com/Saryace)), profesora de la asignatura, por su guía durante el desarrollo del proyecto, su dedicación pedagógica y su apoyo en la incorporación de herramientas de análisis reproducible y visualización en R y GitHub. 
+Se extiende un especial agradecimiento a **Sara ([Perfil en GitHub](https://github.com/Saryace))**, profesora de la asignatura, por su guía durante el desarrollo del proyecto, su dedicación pedagógica y su apoyo en la incorporación de herramientas de análisis reproducible y visualización en R y GitHub. 
 
 ### Referencias e inspiración metodológica
 * **Palmer Penguins (Allison Horst y colaboradores) ([Sitio oficial](https://allisonhorst.github.io/palmerpenguins/):** Conjunto de datos y material didáctico fundamental para el aprendizaje práctico de R, RStudio y la gramática de gráficos, que facilitó la transición hacia el análisis aplicado en este proyecto. 
