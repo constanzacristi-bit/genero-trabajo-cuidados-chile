@@ -17,21 +17,32 @@ En Chile, la participación laboral masculina alcanza el 73,1%, mientras que la 
 A partir de este resultado, se establece una base para el análisis. Aunque la brecha nacional es amplia, su magnitud no necesariamente es homogénea entre territorios.
 
 2. La brecha de género es mayor en las zonas rurales
-Al incorporar en el análisis la dimensión territorial, se puede observar una diferencia de 28,3 puntos en la participación laboral en zonas rurales, en comparación con un 18,7 en zonas urbanas.
+Al incorporar en el análisis la dimensión territorial, se puede observar una brecha de 28,3 puntos porcentuales en la participación laboral en zonas rurales, en comparación con un 18,7 en zonas urbanas.
 
 Estos resultados muestran que los promedios nacionales ocultan diferencias de participación laboral entre territorios rurales y urbanos.  Las mujeres que viven en territorios rurales tienen una tasa de participación laboral del 38,7%, lo que es inferior al 55,3% que se puede observar en mujeres que viven en territorios urbanos.
 
 3. Cuidados y quehaceres domésticos entre las razones para no buscar empleo
-Al examinar los motivos declarados para no buscar empleo, también surgen diferencias importantes.  Entre las mujeres inactivas de 15 años o más, el 40,6% en zonas rurales atribuye a las responsabilidades de cuidado o quehaceres domésticos la razón principal para estar fuera del mercado laboral, en comparación con el 32,4% de mujeres que zonas urbanas.  Entre los hombres inactivos, en cambio, estas cifras caen al 5,0% en zonas rurales y al 3,5% en zonas urbanas.
+Al examinar los motivos declarados para no buscar empleo, también surgen diferencias importantes.  Entre las mujeres inactivas de 15 años o más, el 40,6% en zonas rurales atribuye a las responsabilidades de cuidado o quehaceres domésticos la razón principal para estar fuera del mercado laboral, en comparación con el 32,4% de mujeres que viven en zonas urbanas.  Entre los hombres inactivos, en cambio, estas cifras caen al 5,0% en zonas rurales y al 3,5% en zonas urbanas.
 
-Por lo tanto se pueden evidenciar diferencias relevantes por sexo y por territorio en las razones declaradas para no buscar empleo. 
+Por lo tanto, se observan diferencias relevantes por sexo y por territorio en las razones declaradas para no buscar empleo. 
 
 4. ¿Qué responsabilidades presentan las mayores diferencias territoriales?
-Al examinar los motivos indicados por las mujeres inactivas, se aprecia que la brecha entre zonas rurales y urbanas no es homogénea. La mayor divergencia se registra en las tareas del hogar, cuya importancia relativa es 8,66 puntos porcentuales más alta entre las mujeres rurales inactivas.  En el cuidado de niños y niñas, la brecha es de −1,82 puntos porcentuales, evidenciando una mayor prevalencia en las zonas urbanas.  Respecto al cuidado de personas adultas mayores, las diferencias vuelven a inclinarse hacia las zonas rurales, con +0,95 puntos porcentuales.  Al estudiar el cuidado de otros familiares, se observa una diferencia en la variación de +0,37 puntos, que no resulta estadísticamente significativa, ya que su intervalo de confianza incluye el cero.
+Al examinar los motivos indicados por las mujeres inactivas, se aprecia que la brecha entre zonas rurales y urbanas no es homogénea. La mayor divergencia se registra en las tareas del hogar, cuya importancia relativa es 8,66 puntos porcentuales más alta entre las mujeres rurales inactivas.  En el cuidado de niños y niñas, la brecha es de −1,82 puntos porcentuales, evidenciando una mayor prevalencia en las zonas urbanas.  Respecto al cuidado de personas adultas mayores, las diferencias vuelven a inclinarse hacia las zonas rurales, con +0,95 puntos porcentuales.  Al estudiar el cuidado de otros familiares, se observa una diferencia de +0,37 puntos porcentuales, que no resulta estadísticamente significativa, ya que su intervalo de confianza incluye el cero.
 
 Estos resultados permiten acotar la evidencia previa, la principal diferencia territorial entre las razones examinadas corresponde a los quehaceres del hogar.
 
 ## Metodología
+
+Este proyecto desarrolla un análisis descriptivo de las brechas de género en la participación laboral y la distribución de las responsabilidades de cuidado en Chile, a partir de los microdatos de la Encuesta de Caracterización Socioeconómica Nacional (CASEN) 2024.
+
+Para dimensionar las asimetrías territoriales y de género, las estimaciones se estructuran en dos universos de análisis:
+
+* **Participación laboral:** Se evalúa sobre la población en edad de trabajar (15 años o más), desagregando los resultados por sexo y zona de residencia (urbana y rural).
+* **Trabajo doméstico y de cuidados:** Se focaliza en la población económicamente inactiva (15 años o más), examinando los motivos declarados para no buscar empleo.
+
+**Estrategia de estimación:** Todas las métricas incorporan el diseño muestral complejo de la encuesta mediante factores de expansión, estratos y unidades primarias de muestreo (UPM). Los resultados se reportan como proporciones poblacionales, brechas en puntos porcentuales (pp) e intervalos de confianza al 95 %.
+
+*Alcance metodológico:* Este estudio tiene un carácter estrictamente exploratorio y descriptivo; en consecuencia, las diferencias observadas reflejan asociaciones poblacionales y no deben interpretarse como relaciones causales.
 
 ## Diccionario de datos
 
@@ -46,7 +57,7 @@ scripts/05_diccionario.R.
 
 Para asegurar la integridad y consistencia interna de los datos procesados, se implementaron controles automatizados de validación estructural, de contenido, de dominio y de tratamiento de valores faltantes sobre las variables e indicadores del proyecto. 
 
-Todas las pruebas ejecutadas superaron satisfactoriamente los umbrales y reglas definidas. *Alcance metodológico:* Estos controles garantizan la coherencia lógica y programación de las bases de datos, pero no sustituyen una auditoría externa de las estimaciones estadísticas finales.
+Todas las pruebas ejecutadas superaron satisfactoriamente los umbrales y reglas definidas. *Alcance metodológico:* Las pruebas ejecutadas superaron satisfactoriamente las reglas de consistencia definidas para las variables e indicadores del análisis. Alcance metodológico: Si bien estas verificaciones permiten detectar anomalías en la calidad de los datos, no sustituyen una auditoría independiente de las estimaciones estadísticas.
 
 **[Consultar resultados de validación](resultados/validacion_calidad.csv)**
 
@@ -96,10 +107,12 @@ El análisis se desarrolla en R utilizando datos de la Encuesta CASEN 2024. Para
 Los códigos se encuentran organizados en la carpeta scripts/. Se ejecutan en el siguiente orden:
 source("scripts/01_preparacion.R")
 source("scripts/02_indicadores.R")
+source("scripts/04_validacion_proyecto.R")
+source("scripts/05_diccionario.R")
 source("scripts/03_visualizaciones.R")
+
 Para realizar el análisis se utilizan paquetes dplyr, haven, srvyr, survey, tidyr y ggplot2. El detalle está especificado en los scripts.  Al ejectuar se reconstruyen los indicadores y se generan 4 visualizaciones a partir de los datos originales. 
 
-El proyecto se encuentra en desarrollo, por lo que los análisis y visualizaciones se incorporarán prontamente. 
 ## Fuentes de Datos
 La investigación va a utilizar la Encuesta de Caracterización Socioeconómica Nacional (CASEN 2024) como fuente de información, ya que permite analizar las brechas de género en la participación laboral y las tareas de cuidado desde una perspectiva territorial.
 
