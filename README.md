@@ -151,4 +151,15 @@ La base empírica de este proyecto corresponde a los microdatos de la **Encuesta
 *Nota de acceso:* Debido al tamaño del archivo, los microdatos originales no se alojan en este repositorio. Sin embargo, para reproducir los resultados, descarga el archivo desde el portal oficial indicado y guárdalo en `datos/01_datos_crudos/casen_2024.rdata`.
 
 # Contexto y Agradecimientos
-Este proyecto se enmarca en el trabajo final del curso de Visualización de Datos Ambientales de la Facultad de Agronomía y Sistemas Naturales de la Pontificia Universidad Católica. Para su desarrollo, se agradece especialmente la inspiración de los repositorios y el sitio web de Bastián Olea (https://github.com/bastianolea), cuyos trabajos sobre análisis y visualización de datos en R para Chile, brechas de género y otras temáticas sociales han servido como un valioso referente metodológico y visual.
+
+## Créditos y agradecimientos
+
+Este proyecto constituye el trabajo final del curso **Visualización de Datos Ambientales**, impartido en la Facultad de Agronomía y Sistemas Naturales de la Pontificia Universidad Católica de Chile.
+
+Se extiende un especial agradecimiento a **Sara** ([Perfil en GitHub](https://github.com/Saryace)), profesora de la asignatura, por su guía durante el desarrollo del proyecto, su dedicación pedagógica y su apoyo en la incorporación de herramientas de análisis reproducible y visualización en R y GitHub. 
+
+### Referencias e inspiración metodológica
+* **Palmer Penguins (Allison Horst y colaboradores) ([Sitio oficial](https://allisonhorst.github.io/palmerpenguins/):** Conjunto de datos y material didáctico fundamental para el aprendizaje práctico de R, RStudio y la gramática de gráficos, que facilitó la transición hacia el análisis aplicado en este proyecto. 
+* **Bastián Olea: ([GitHub](https://github.com/bastianolea))** Sus repositorios abiertos y recursos sobre análisis de datos sociales en R —en particular aquellos enfocados en brechas de género y desigualdades territoriales— representaron una referencia metodológica y estética directa para el diseño de las visualizaciones. 
+
+El conjunto de estos aportes resultó determinante para consolidar las competencias de programación, validación y comunicación visual aplicadas en este repositorio.
