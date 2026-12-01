@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Brechas de género en la participación laboral y las responsabilidades de cuidado.</title>
+<title>Brechas de género en la participación laboral y las responsabilidades de cuidado</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -40,21 +40,36 @@ ul.task-list li input[type="checkbox"] {
 <link href="Brechas de género en la participación laboral y las responsabilidades de cuidado_files/libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="Brechas de género en la participación laboral y las responsabilidades de cuidado_files/libs/bootstrap/bootstrap.min.js"></script>
 <link href="Brechas de género en la participación laboral y las responsabilidades de cuidado_files/libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="Brechas de género en la participación laboral y las responsabilidades de cuidado_files/libs/bootstrap/bootstrap-943e08653f4bd8ac7ab9292bfc489267.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="Brechas de género en la participación laboral y las responsabilidades de cuidado_files/libs/bootstrap/bootstrap-4f411e114d711e524ac8968afe1debc7.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 
 
 </head>
 
-<body class="fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+<body class="quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-content" class="page-columns page-rows-contents page-layout-article">
-
+<div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+  <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Contenido</h2>
+   
+  <ul class="collapse">
+  <li><a href="#introducción" id="toc-introducción" class="nav-link active" data-scroll-target="#introducción">Introducción</a></li>
+  <li><a href="#pregunta-principal" id="toc-pregunta-principal" class="nav-link" data-scroll-target="#pregunta-principal">Pregunta principal</a></li>
+  <li><a href="#preguntas-exploratorias" id="toc-preguntas-exploratorias" class="nav-link" data-scroll-target="#preguntas-exploratorias">Preguntas exploratorias</a></li>
+  <li><a href="#resultados-y-visualizaciones" id="toc-resultados-y-visualizaciones" class="nav-link" data-scroll-target="#resultados-y-visualizaciones">Resultados y visualizaciones</a></li>
+  <li><a href="#reflexiones-finales" id="toc-reflexiones-finales" class="nav-link" data-scroll-target="#reflexiones-finales">Reflexiones finales</a></li>
+  <li><a href="#conceptos-clave" id="toc-conceptos-clave" class="nav-link" data-scroll-target="#conceptos-clave">Conceptos clave</a></li>
+  <li><a href="#nota-metodológica-y-fuente-de-datos" id="toc-nota-metodológica-y-fuente-de-datos" class="nav-link" data-scroll-target="#nota-metodológica-y-fuente-de-datos">Nota metodológica y fuente de datos</a></li>
+  <li><a href="#metodología-y-fuentes" id="toc-metodología-y-fuentes" class="nav-link" data-scroll-target="#metodología-y-fuentes">Metodología y fuentes</a></li>
+  </ul>
+</nav>
+</div>
 <main class="content" id="quarto-document-content" tabindex="-1">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Brechas de género en la participación laboral y las responsabilidades de cuidado.</h1>
-<p class="subtitle lead">Diferencias entre zonas urbanas y rurales de Chile.</p>
+<h1 class="title">Brechas de género en la participación laboral y las responsabilidades de cuidado</h1>
+<p class="subtitle lead">Diferencias entre zonas urbanas y rurales de Chile</p>
 </div>
 
 
@@ -71,35 +86,94 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="contexto-y-agradecimientos" class="level2">
-<h2 class="anchored" data-anchor-id="contexto-y-agradecimientos"><strong>Contexto y Agradecimientos</strong></h2>
-<p>Este proyecto se enmarca en el trabajo final del curso de Visualización de Datos Ambientales de la Facultad de Agronomía y Sistemas Naturales de la Pontificia Universidad Católica. Para su desarrollo, se agradece especialmente la inspiración de los repositorios y el sitio web de Bastián Olea (<a href="https://github.com/bastianolea" class="uri">https://github.com/bastianolea</a>), cuyos trabajos sobre análisis y visualización de datos en R para Chile, brechas de género y otras temáticas sociales han servido como un valioso referente metodológico y visual.</p>
-</section>
-<section id="brechas-de-género-en-la-participación-laboral-y-las-responsabilidades-de-cuidado-diferencias-entre-zonas-urbanas-y-rurales-de-chile." class="level2">
-<h2 class="anchored" data-anchor-id="brechas-de-género-en-la-participación-laboral-y-las-responsabilidades-de-cuidado-diferencias-entre-zonas-urbanas-y-rurales-de-chile."><strong>Brechas de género en la participación laboral y las responsabilidades de cuidado: diferencias entre zonas urbanas y rurales de Chile.</strong></h2>
-<p>Las brechas de género en la participación laboral constituyen un desafío crucial para la equidad económica en Chile. Si bien la evidencia nacional muestra que la distribución desigual del trabajo no remunerado y de cuidados restringe la inserción laboral de las mujeres, los promedios nacionales pueden ocultar diferencias importantes entre zonas urbanas y rurales del país. ¿Qué ocurre cuándo comparamos estas diferencias territoriales? ¿Se mantienen las mismas brechas?</p>
-<p>Este proyecto es una exploración inicial de los datos de la Encuesta de Caracterización Socioeconómica Nacional (CASEN) 2024, con el propósito de profundizar en cómo estas brechas se manifiestan en distintos contextos territoriales y examinar la importancia de las responsabilidades de cuidado y los quehaceres domésticos entre las razones declaradas para no buscar empleo.</p>
+<section id="introducción" class="level2">
+<h2 class="anchored" data-anchor-id="introducción">Introducción</h2>
+<p>Las brechas de género en la participación laboral constituyen un desafío para la equidad económica en Chile. Aunque los promedios nacionales permiten dimensionar estas desigualdades, pueden ocultar diferencias relevantes entre zonas urbanas y rurales.</p>
+<p>A partir de los microdatos de la Encuesta de Caracterización Socioeconómica Nacional (CASEN) 2024, este proyecto explora las brechas de participación laboral según sexo y territorio, y examina la importancia de los cuidados y quehaceres domésticos entre los motivos declarados para no buscar empleo.</p>
 </section>
 <section id="pregunta-principal" class="level2">
-<h2 class="anchored" data-anchor-id="pregunta-principal"><strong>Pregunta principal</strong></h2>
+<h2 class="anchored" data-anchor-id="pregunta-principal">Pregunta principal</h2>
 <p>¿Cómo varía la brecha de género en la participación laboral entre zonas urbanas y rurales de Chile, y qué importancia tienen las responsabilidades de cuidado entre las razones declaradas para no buscar empleo?</p>
 </section>
 <section id="preguntas-exploratorias" class="level2">
-<h2 class="anchored" data-anchor-id="preguntas-exploratorias"><strong>Preguntas exploratorias</strong></h2>
+<h2 class="anchored" data-anchor-id="preguntas-exploratorias">Preguntas exploratorias</h2>
 <ol type="1">
-<li><p>¿Qué revelan los promedios nacionales sobre las brechas de género en la participación laboral?</p></li>
-<li><p>¿Cómo varían estas brechas entre zonas urbanas y rurales?</p></li>
-<li><p>¿Existen diferencias de género y territoriales en las razones declaradas para no buscar empleo?</p></li>
-<li><p>¿Qué importancia tienen las responsabilidades de cuidado y los quehaceres domésticos entre estas razones?</p></li>
+<li>¿Qué revelan los promedios nacionales sobre las brechas de género en la participación laboral?</li>
+<li>¿Cómo varían estas brechas entre zonas urbanas y rurales?</li>
+<li>¿Existen diferencias de género y territoriales en las razones declaradas para no buscar empleo?</li>
+<li>¿Qué importancia tienen las responsabilidades de cuidado y los quehaceres domésticos entre estas razones?</li>
 </ol>
 </section>
 <section id="resultados-y-visualizaciones" class="level2">
-<h2 class="anchored" data-anchor-id="resultados-y-visualizaciones"><strong>Resultados y visualizaciones</strong></h2>
-<p><img src="images/grafico_02_participacion_urbano_rural.png" class="img-fluid" style="width:65.0%"></p>
+<h2 class="anchored" data-anchor-id="resultados-y-visualizaciones">Resultados y visualizaciones</h2>
+<section id="participación-laboral-a-nivel-nacional" class="level3">
+<h3 class="anchored" data-anchor-id="participación-laboral-a-nivel-nacional">1. Participación laboral a nivel nacional</h3>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/grafico_01_participacion_nacional.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:80.0%"></p>
+</figure>
+</div>
+<p><strong>En síntesis:</strong> Las diferencias nacionales plantean la necesidad de examinar cómo cambia esta desigualdad entre territorios.</p>
 </section>
-<section id="fuente" class="level2">
-<h2 class="anchored" data-anchor-id="fuente"><strong>Fuente</strong></h2>
-<p>Encuesta CASEN 2024. Elaboración propia.</p>
+<section id="participación-laboral-en-zonas-urbanas-y-rurales" class="level3">
+<h3 class="anchored" data-anchor-id="participación-laboral-en-zonas-urbanas-y-rurales">2. Participación laboral en zonas urbanas y rurales</h3>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/grafico_02_participacion_urbano_rural.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:80.0%"></p>
+</figure>
+</div>
+<p><strong>En síntesis:</strong> La mayor brecha rural abre una nueva pregunta: ¿qué diferencias existen en los motivos declarados para no buscar empleo?</p>
+</section>
+<section id="cuidados-y-quehaceres-domésticos-entre-los-motivos-para-no-buscar-empleo" class="level3">
+<h3 class="anchored" data-anchor-id="cuidados-y-quehaceres-domésticos-entre-los-motivos-para-no-buscar-empleo">3. Cuidados y quehaceres domésticos entre los motivos para no buscar empleo</h3>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/grafico_03_cuidados_inactividad.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:80.0%"></p>
+</figure>
+</div>
+<p><strong>En síntesis:</strong> Los cuidados y quehaceres domésticos muestran una marcada desigualdad de género en ambos territorios.</p>
+</section>
+<section id="motivos-para-no-buscar-empleo-entre-mujeres-urbanas-y-rurales" class="level3">
+<h3 class="anchored" data-anchor-id="motivos-para-no-buscar-empleo-entre-mujeres-urbanas-y-rurales">4. Motivos para no buscar empleo entre mujeres urbanas y rurales</h3>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/grafico_04_diferencias_cuidado.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:80.0%"></p>
+</figure>
+</div>
+<p><strong>En síntesis:</strong> Los quehaceres del hogar destacan como la principal diferencia territorial entre los motivos analizados.</p>
+</section>
+</section>
+<section id="reflexiones-finales" class="level2">
+<h2 class="anchored" data-anchor-id="reflexiones-finales">Reflexiones finales</h2>
+<p>Los resultados muestran que la desigualdad de género en la participación laboral varía según el territorio, con una brecha más pronunciada en las zonas rurales.</p>
+<p>Entre las personas económicamente inactivas, los motivos relacionados con cuidados y quehaceres domésticos son declarados con mayor frecuencia por mujeres. En particular, los quehaceres del hogar presentan la mayor diferencia rural-urbana entre los motivos analizados.</p>
+<p>Estos hallazgos destacan la importancia de considerar conjuntamente las dimensiones de género y territorio al estudiar la participación laboral. Sin embargo, el carácter descriptivo del análisis no permite establecer relaciones causales entre las responsabilidades de cuidado y las brechas observadas.</p>
+</section>
+<section id="conceptos-clave" class="level2">
+<h2 class="anchored" data-anchor-id="conceptos-clave">Conceptos clave</h2>
+<ul>
+<li><strong>Participación laboral:</strong> Proporción de personas de 15 años o más que forman parte de la fuerza de trabajo, ya sea porque están ocupadas o desocupadas.</li>
+<li><strong>Población económicamente inactiva:</strong> Personas que no se encuentran ocupadas ni desocupadas, según la clasificación de condición de actividad utilizada en CASEN.</li>
+<li><strong>Puntos porcentuales (pp):</strong> Unidad que expresa la diferencia absoluta entre dos porcentajes.</li>
+<li><strong>Intervalo de confianza del 95 %:</strong> Intervalo estimado a partir de los datos muestrales mediante un procedimiento estadístico con una cobertura nominal del 95 %.</li>
+</ul>
+</section>
+<section id="nota-metodológica-y-fuente-de-datos" class="level2">
+<h2 class="anchored" data-anchor-id="nota-metodológica-y-fuente-de-datos">Nota metodológica y fuente de datos</h2>
+<p>El análisis utiliza los microdatos de CASEN 2024, considerando a la población de 15 años o más.</p>
+<p>Las tasas de participación laboral corresponden a la proporción de personas ocupadas y desocupadas respecto de la población de 15 años o más. Para analizar los motivos declarados para no buscar empleo, se considera a las personas económicamente inactivas de 15 años o más.</p>
+<p>Las estimaciones incorporan los factores de expansión, estratos y unidades primarias de muestreo correspondientes al diseño muestral de CASEN 2024. Los resultados tienen carácter descriptivo y no permiten establecer relaciones causales.</p>
+<p>El procesamiento de los datos, la definición de variables y los controles de calidad se encuentran documentados en el <a href="https://github.com/constanzacristi-bit/genero-trabajo-cuidados-chile">repositorio del proyecto</a>, junto con el diccionario de datos y los scripts utilizados.</p>
+</section>
+<section id="metodología-y-fuentes" class="level2">
+<h2 class="anchored" data-anchor-id="metodología-y-fuentes">Metodología y fuentes</h2>
+<p>Los microdatos utilizados corresponden al recurso <strong><a href="https://bidat.gob.cl/details/ficha/dato/base-de-datos-casen-2024-r">Base de datos Casen 2024 R</a></strong>, disponible en formato RDATA en el Banco Integrado de Datos (BIDAT) del Ministerio de Desarrollo Social y Familia de Chile.</p>
+<p>Para su procesamiento, la base se almacenó localmente como <code>datos/01_datos_crudos/casen_2024.rdata</code>. Este archivo constituye la fuente de los microdatos utilizados para calcular los indicadores y elaborar las cuatro visualizaciones.</p>
+<p>Los microdatos originales no se incluyen en el repositorio debido al tamaño del archivo.</p>
+<section id="nota-metodológica" class="level3">
+<h3 class="anchored" data-anchor-id="nota-metodológica">Nota metodológica</h3>
+<p>Encuesta CASEN 2024, Ministerio de Desarrollo Social y Familia. Elaboración propia.</p>
+</section>
 </section>
 
 </main>
