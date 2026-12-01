@@ -22,10 +22,12 @@ Las brechas de género en la participación laboral constituyen un desafío para
 
 A partir de los microdatos de la Encuesta de Caracterización Socioeconómica Nacional (CASEN) 2024, este proyecto explora cómo varían estas desigualdades según sexo y territorio, y examina los cuidados y quehaceres domésticos entre los motivos declarados para no buscar empleo.
 
-::: {.callout-note appearance="simple"}
-## La pregunta que guía esta exploración
+::: {.pregunta-principal}
+
+**LA PREGUNTA QUE GUÍA ESTA EXPLORACIÓN**
 
 ¿Cómo varía la brecha de género en la participación laboral entre zonas urbanas y rurales de Chile, y qué importancia tienen las responsabilidades de cuidado entre los motivos declarados para no buscar empleo?
+
 :::
 
 ## Una historia en cuatro visualizaciones
