@@ -136,17 +136,19 @@ Los resultados se almacenan en las carpetas
 `datos/02_datos_consolidados/` y `resultados/`.
 
 ## Fuentes de Datos
-La investigación va a utilizar la Encuesta de Caracterización Socioeconómica Nacional (CASEN 2024) como fuente de información, ya que permite analizar las brechas de género en la participación laboral y las tareas de cuidado desde una perspectiva territorial.
 
-Encuesta CASEN 2024: elaborada por el Ministerio de Desarrollo Social y Familia de Chile. Esta encuesta proporciona información socioeconómica de los hogares y sus integrantes. Para este proyecto se utilizarán variables relacionadas con:
-Sexo de las personas.
-Participación en el mercado laboral.
-Realización de tareas de cuidado, según las variables disponibles.
-Comuna de residencia.
+La base empírica de este proyecto corresponde a los microdatos de la **Encuesta de Caracterización Socioeconómica Nacional (CASEN) 2024**, elaborada por el Ministerio de Desarrollo Social y Familia de Chile y obtenida a través del portal oficial de datos abiertos del Banco Integrado de Datos (BIDAT).
 
-Se considerarán los factores de expansión y las limitaciones de representatividad de CASEN para realizar e interpretar las comparaciones territoriales. 
+### Ficha técnica de la fuente
+* **Institución:** Ministerio de Desarrollo Social y Familia de Chile.
+* **Base de datos:** Encuesta CASEN 2024.
+* **Portal de descarga:** Banco Integrado de Datos (BIDAT).
+* **Formato utilizado:** `.rdata` (base de datos nativa para R).
+* **Acceso oficial:** [Base de datos CASEN 2024 – BIDAT](#) *(reemplazar `#` con la URL correspondiente)*.
 
-La base de datos de CASEN 2024 se puede descargar en el siguiente enlace https://bidat.gob.cl/details/ficha/dataset/base-de-datos-casen-2024
+**Variables seleccionadas:** Del cuestionario original se extrajeron los campos correspondientes a sexo, edad, condición de actividad económica, zona de residencia (urbana/rural) y motivos declarados para no buscar empleo, junto con los factores de expansión y las variables estructurales del diseño muestral complejo.
+
+*Nota de acceso:* Debido al tamaño del archivo, los microdatos originales no se alojan en este repositorio. Sin embargo, para reproducir los resultados, descarga el archivo desde el portal oficial indicado y guárdalo en `datos/01_datos_crudos/casen_2024.rdata`.
 
 # Contexto y Agradecimientos
 Este proyecto se enmarca en el trabajo final del curso de Visualización de Datos Ambientales de la Facultad de Agronomía y Sistemas Naturales de la Pontificia Universidad Católica. Para su desarrollo, se agradece especialmente la inspiración de los repositorios y el sitio web de Bastián Olea (https://github.com/bastianolea), cuyos trabajos sobre análisis y visualización de datos en R para Chile, brechas de género y otras temáticas sociales han servido como un valioso referente metodológico y visual.
