@@ -159,7 +159,21 @@ Este proyecto constituye el trabajo final del curso **Visualización de Datos Am
 Se extiende un especial agradecimiento a **Sara ([Perfil en GitHub](https://github.com/Saryace))**, profesora de la asignatura, por su guía durante el desarrollo del proyecto, su dedicación pedagógica y su apoyo en la incorporación de herramientas de análisis reproducible y visualización en R y GitHub. 
 
 ### Referencias e inspiración metodológica
+
 * **Palmer Penguins (Allison Horst y colaboradores) ([Sitio oficial](https://allisonhorst.github.io/palmerpenguins/):** Conjunto de datos y material didáctico fundamental para el aprendizaje práctico de R, RStudio y la gramática de gráficos, que facilitó la transición hacia el análisis aplicado en este proyecto. 
 * **Bastián Olea: ([GitHub](https://github.com/bastianolea))** Sus repositorios abiertos y recursos sobre análisis de datos sociales en R —en particular aquellos enfocados en brechas de género y desigualdades territoriales— representaron una referencia metodológica y estética directa para el diseño de las visualizaciones. 
 
 El conjunto de estos aportes resultó determinante para consolidar las competencias de programación, validación y comunicación visual aplicadas en este repositorio.
+
+## Uso del repositorio y retroalimentación
+
+Este repositorio tiene fines estrictamente académicos y busca documentar y compartir el análisis y la visualización de las brechas de género en la participación laboral y las responsabilidades de cuidado en Chile.
+
+El código, las visualizaciones y la documentación se ponen a disposición como material de consulta y aprendizaje para quienes deseen abordar análisis similares, respetando y citando las fuentes originales de información.
+
+Dado que este proyecto forma parte de mi aprendizaje en R, RStudio y GitHub, son muy bienvenidos todos los comentarios, sugerencias y propuestas de mejora sobre el código, la reproducibilidad, las decisiones metodológicas o el diseño visual.
+
+**Retroalimentación:** Este proyecto forma parte de mi proceso de aprendizaje en R y visualización de datos. Cualquier comentario, pregunta o sugerencia de mejora es bienvenido y puede compartirse abriendo una Issue en este repositorio.
+
+
+
